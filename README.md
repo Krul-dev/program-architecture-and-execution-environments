@@ -6,16 +6,20 @@ This is a learning repository, not an application or a StatHub infrastructure im
 
 ## Repository organization
 
+Resources are classified primarily according to their purpose, and secondarily according to their representational format and conceptual scope.
+
 | Path | Purpose |
 |---|---|
 | [AGENTS.md](AGENTS.md) | Entry point for AI collaborators and context initialization. |
+| `docs/` | Textual documentation concerning the investigation. |
 | [docs/roadmap.md](docs/roadmap.md) | Accepted progression of areas and milestones. |
 | [docs/status.md](docs/status.md) | Current investigation status and next activity. |
-| [docs/diagrams/](docs/diagrams/) | Reusable roadmap illustrations. |
+| `images/` | Graphical intellectual resources developed within the investigation, organized into subdirectories according to their conceptual scope or purpose. |
+| [images/roadmap/](images/roadmap/README.md) | Reusable roadmap diagrams. |
 | [ai-context/personal-repository/](ai-context/personal-repository/README.md) | Investigation-specific instructions and established conceptual distinctions. |
 | `ai-context/personal-global/` | Locally provisioned Core Personal AI-Context Package; not tracked in Git. |
-| [investigations/](investigations/README.md) | Milestone notes, experimental designs, source files and retained evidence. |
-| [references/](references/README.md) | Reference material and provenance. |
+| [investigations/](investigations/README.md) | Milestone-specific notes, experiments and evidence. |
+| [references/](references/README.md) | Intellectual resources obtained from other sources or activities, with their provenance. |
 
 ## Getting started
 

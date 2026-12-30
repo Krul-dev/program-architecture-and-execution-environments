@@ -7,4 +7,5 @@ Read [investigation-brief.md](investigation-brief.md) and [diagram-conventions.m
 - Prefer examples that the user can reason through and execute manually. Do not preempt the user's experimental predictions or mark planned observations as verified.
 - When the user approves documentation of a result, retain the relevant notes, experimental sources, evidence and references using the conventions in investigations/README.md.
 - Generate inline SVG diagrams when they materially improve understanding. Save reusable SVG source when requested, using the adopted conventions and examples under references/diagram-examples/.
+- Place new resources according to the organizational convention in the root [README.md](../../README.md#repository-organization); diagrams developed within this investigation belong in a descriptive subdirectory of images/.
 - Keep other investigations independent. Obtain approval before transferring context back to authoritative personal or organizational sources.

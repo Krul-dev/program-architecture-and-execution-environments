@@ -4,7 +4,7 @@ This is the accepted working roadmap for investigating program architecture and 
 
 The introductory hardware area and explicit ABI investigation establish prerequisites for the original scope. Compilation, interpretation and just-in-time compilation are mechanisms that can coexist.
 
-![Architecture of the investigation](diagrams/architecture-of-the-investigation.svg)
+![Architecture of the investigation](../images/roadmap/architecture-of-the-investigation.svg)
 
 ## Area 0 — Hardware Foundations
 
@@ -35,7 +35,7 @@ Reference technologies: C, GCC, GNU Binutils, Linux, ELF, and the System V AMD64
 | I.1.5 | Linking and executable construction |
 | I.1.6 | ELF executable structure |
 
-![Native program translation](diagrams/native-program-translation.svg)
+![Native program translation](../images/roadmap/native-program-translation.svg)
 
 ### I.2 — Programs, processes and execution environments
 
@@ -89,7 +89,7 @@ Distinguish C semantic properties from particular memory-region implementations.
 | I.5.7 | Fragmentation and allocation metadata |
 | I.5.8 | Object lifetime and memory management errors |
 
-![Memory management responsibilities](diagrams/memory-management-responsibilities.svg)
+![Memory management responsibilities](../images/roadmap/memory-management-responsibilities.svg)
 
 Consider implementing a small allocator over a preallocated pool, independently of OS resource acquisition.
 
@@ -172,7 +172,7 @@ Tie implementation-specific claims to selected versions.
 
 ### II.4 — Consolidation of interpreter architecture
 
-![Interpreted execution architecture](diagrams/interpreted-execution-architecture.svg)
+![Interpreted execution architecture](../images/roadmap/interpreted-execution-architecture.svg)
 
 **Completion criterion:** Relate execution of Lua and Python expressions to internal representations and native mechanisms employed by the implementations.
 
@@ -216,7 +216,7 @@ Reference technologies: Java, JVM specification, and HotSpot.
 
 **Completion criterion:** Compare architectures without relying on a rigid compiled-versus-interpreted language classification.
 
-![Function execution mechanisms](diagrams/function-execution-mechanisms.svg)
+![Function execution mechanisms](../images/roadmap/function-execution-mechanisms.svg)
 
 ## Experimental methodology
 
@@ -238,7 +238,7 @@ Introduce tools when relevant rather than beginning with a separate tools course
 | javac | Java compilation |
 | javap | Class files and bytecode |
 
-![Experimental investigation workflow](diagrams/experimental-investigation-workflow.svg)
+![Experimental investigation workflow](../images/roadmap/experimental-investigation-workflow.svg)
 
 Complement experiments with authoritative documentation and source code; observed implementation behavior alone does not establish language semantics.
 
