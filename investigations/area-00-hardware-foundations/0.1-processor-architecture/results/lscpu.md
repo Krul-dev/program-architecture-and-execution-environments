@@ -1,6 +1,6 @@
 # Reference processor information
 
-This document retains the output of `lscpu` on the Linux host intended for the experiments of this repository. It belongs to Investigation 0.1.1 — Instruction Set Architecture and Microarchitecture, within [Milestone 0.1](../README.md).
+This document retains the outputs of `lscpu` obtained on the Linux host intended for the experiments of this repository. It belongs to Investigation 0.1.1 — Instruction Set Architecture and Microarchitecture, within [Milestone 0.1](../README.md).
 
 ## Objective
 
@@ -96,10 +96,70 @@ The following values are reported in the output:
 - With one socket, the eight cores per socket correspond to eight physical cores in total.
 - Two threads on each of eight cores would yield 16 logical CPUs, whereas 12 are reported. The value of two threads per core therefore cannot be read as applying uniformly to all eight cores. This output alone does not establish how the logical CPUs are distributed among them.
 
+## Processor topology experiment
+
+This experiment verifies the relationship between physical cores and logical CPUs left open by the preceding output. It was conducted on 2026-12-30 in the same execution environment.
+
+### Experimental prediction
+
+Before the command was first executed, the following was predicted:
+
+- Twelve logical CPU identifiers would be reported.
+- Four physical core identifiers would occur twice.
+- Four physical core identifiers would occur once.
+
+### Topology command
+
+```bash
+lscpu -e=CPU,CORE,SOCKET,ONLINE,MAXMHZ
+```
+
+### Topology output
+
+```text
+CPU CORE SOCKET ONLINE    MAXMHZ
+  0    0      0    yes 4400.0000
+  1    0      0    yes 4400.0000
+  2    1      0    yes 4400.0000
+  3    1      0    yes 4400.0000
+  4    2      0    yes 4400.0000
+  5    2      0    yes 4400.0000
+  6    3      0    yes 4400.0000
+  7    3      0    yes 4400.0000
+  8    4      0    yes 3300.0000
+  9    5      0    yes 3300.0000
+ 10    6      0    yes 3300.0000
+ 11    7      0    yes 3300.0000
+```
+
+The command was executed first by the user and subsequently by the AI assistant for this record. Both outputs are identical.
+
+### Topology observations
+
+The output confirms the prediction. It reports the following:
+
+| Logical CPUs | Physical cores | Logical CPUs per core | Reported maximum frequency |
+|---|---|---|---|
+| 0–7 | 0–3 | 2 | 4.4 GHz |
+| 8–11 | 4–7 | 1 | 3.3 GHz |
+
+All logical CPUs are online, and all physical cores belong to socket 0.
+
+### Topology interpretation
+
+Physical cores 0–3 are interpreted as Performance-cores (P-cores) and physical cores 4–7 as Efficient-cores (E-cores). The output does not name core types. The interpretation is consistent with the [processor specifications published by Intel](https://www.intel.com/content/www/us/en/products/sku/132222/intel-core-i512450h-processor-12m-cache-up-to-4-40-ghz/specifications.html), which document four P-cores with a maximum turbo frequency of 4.40 GHz, four E-cores with a maximum of 3.30 GHz, and 12 threads in total.
+
+### Observed Processor Topology
+
+![Observed processor topology](../images/observed-processor-topology.svg)
+
+The diagram represents the correspondence between physical cores and logical CPU identifiers reported by Linux. Its classification of performance and efficiency cores incorporates the preceding interpretation, based on the processor specifications, rather than a direct observation. It does not represent the physical placement of the cores on the semiconductor die.
+
 ## Limitations
 
-- The output is a summary produced by `lscpu` from information available to it on this system. It is neither a processor specification nor a direct examination of the hardware.
-- It does not identify which logical CPUs share a physical core, or whether the cores are of different types.
-- Some values describe the state or configuration at the time of acquisition, such as the frequency scaling percentage, the microcode version and the vulnerability mitigations. They may differ in later executions.
-- The values have not been compared with the manufacturer's documentation. No externally documented hardware characteristics are included here.
-- The output does not indicate which of the reported characteristics are defined by the ISA and which depend on the processor implementation. That distinction remains a subject of the investigation.
+- Both outputs are produced by `lscpu` from information available to it on this system. They are neither processor specifications nor direct examinations of the hardware.
+- The first output does not identify which logical CPUs share a physical core. The topology output does, but it does not name the types of the cores.
+- The core and logical CPU numbers are identifiers reported by Linux, and the maximum frequencies are reported values rather than measurements.
+- Some values in the first output describe the state or configuration at the time of acquisition, such as the frequency scaling percentage, the microcode version and the vulnerability mitigations. They may differ in later executions.
+- Only the core types, core counts, thread count and maximum frequencies have been compared with the manufacturer's documentation.
+- The outputs do not indicate which of the reported characteristics are defined by the ISA and which depend on the processor implementation. That distinction remains a subject of the investigation.

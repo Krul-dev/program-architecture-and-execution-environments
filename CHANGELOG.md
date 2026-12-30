@@ -18,3 +18,4 @@ This document records significant changes to the Program Architecture and Execut
 - CC BY 4.0 licensing of the StatHub reference diagrams, original work of Raul Gomez.
 - Reference processor information for the experimental host, retained as the first experimental evidence.
 - Convention for representing textual experimental evidence in Markdown documents.
+- Observed processor topology of the experimental host, with a diagram relating physical cores to logical CPUs.

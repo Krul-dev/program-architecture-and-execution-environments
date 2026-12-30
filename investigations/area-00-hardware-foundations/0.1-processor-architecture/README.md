@@ -16,7 +16,7 @@ This is the starting milestone of Area 0, Hardware Foundations. The aim is to un
 
 | Evidence | Investigation | Content |
 |---|---|---|
-| [Reference processor information](results/lscpu.md) | 0.1.1 | Output of `lscpu` on the reference host. |
+| [Reference processor information](results/lscpu.md) | 0.1.1 | Outputs of `lscpu` on the reference host, including the correspondence between physical cores and logical CPUs. |
 
 ## Proposed investigation workflow
 
