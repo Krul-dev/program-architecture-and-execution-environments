@@ -4,7 +4,7 @@ This document records the current stage to support continuity across working ses
 
 | Area | Status |
 |---|---|
-| Area 0 — Hardware Foundations | Ready to begin |
+| Area 0 — Hardware Foundations | In progress |
 | Area I — Native Execution | Pending |
 | Area II — Interpreters | Pending |
 | Area III — Managed Runtime Environments | Pending |
@@ -18,13 +18,13 @@ This document records the current stage to support continuity across working ses
 - Initial repository scaffold prepared at the user's request.
 - Repository structure, name and public visibility confirmed; licensing policy adopted.
 
-## Next activity
+## Current activity
 
 **Milestone 0.1 — Processor architecture.** Establish the relationships between processor registers, instruction pointer, processor state, ISA and instruction execution. Begin with conceptual discussion and agree on a minimal manual experiment before running it.
 
 ## Pending decisions
 
-- Determine the actual experimental host configuration and tool versions before drawing implementation-specific conclusions.
+- Determine the relevant tool versions of the experimental host before drawing implementation-specific conclusions. Its processor is recorded in the [reference processor information](../investigations/area-00-hardware-foundations/0.1-processor-architecture/results/lscpu.md).
 - Select exact Lua, CPython and JDK/HotSpot versions when relevant.
 
-No experimental observations or milestone completions have yet been recorded.
+The reference processor information is the only experimental evidence recorded so far. No milestone has been completed.

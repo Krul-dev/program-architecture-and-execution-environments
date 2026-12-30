@@ -33,6 +33,12 @@ Place generated compilation artifacts, such as executables, object files, compil
 
 Retain a generated artifact in `results/` only when it serves an identifiable investigative purpose, such as selected compiler-generated assembly, disassembly, ELF inspection results or execution traces. Record its provenance and generation conditions, including the source, command and tool versions. Manually written assembly is source code and belongs in `src/`.
 
+### Markdown representation of experimental evidence
+
+Textual experimental evidence should ordinarily be retained in Markdown documents that preserve the original observations and provide the contextual information necessary for their interpretation. Reproduce command output completely and without alteration in a fenced `text` block, and distinguish it from interpretations and externally documented facts.
+
+This convention does not preclude CSV, JSON or other structured or binary formats when the nature of the evidence requires them.
+
 ## Reliability and reproducibility
 
 Do not claim observations that have not occurred. Separate documented facts, observations, explanatory models and proposals. Record versions and implementation details needed for reproducibility.

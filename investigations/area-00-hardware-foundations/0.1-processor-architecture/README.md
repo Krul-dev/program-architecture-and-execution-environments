@@ -2,7 +2,7 @@
 
 This is the starting milestone of Area 0, Hardware Foundations. The aim is to understand fundamental processor state and native instruction execution sufficiently to support the investigation of Linux processes.
 
-**Status:** Ready to begin. No experiment has been designed or executed.
+**Status:** In progress. Investigation 0.1.1 — Instruction Set Architecture and Microarchitecture has begun. The reference processor has been identified; no instruction-execution experiment has been designed or executed.
 
 ## Questions for discussion
 
@@ -11,6 +11,12 @@ This is the starting milestone of Area 0, Hardware Foundations. The aim is to un
 - What constitutes the relevant architectural state of a processor?
 - How do machine instructions read and modify that state?
 - Which properties are architectural, and which depend on the concrete processor implementation?
+
+## Retained evidence
+
+| Evidence | Investigation | Content |
+|---|---|---|
+| [Reference processor information](results/lscpu.md) | 0.1.1 | Output of `lscpu` on the reference host. |
 
 ## Proposed investigation workflow
 
