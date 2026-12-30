@@ -16,6 +16,7 @@ This document records the current stage to support continuity across working ses
 - Educational roadmap accepted as the working progression.
 - StatHub visual conventions adopted; six roadmap diagrams reviewed positively.
 - Initial repository scaffold prepared at the user's request.
+- Repository structure, name and public visibility confirmed; licensing policy adopted.
 
 ## Next activity
 
@@ -23,7 +24,6 @@ This document records the current stage to support continuity across working ses
 
 ## Pending decisions
 
-- Confirm the proposed repository structure, name, and visibility.
 - Determine the actual experimental host configuration and tool versions before drawing implementation-specific conclusions.
 - Select exact Lua, CPython and JDK/HotSpot versions when relevant.
 

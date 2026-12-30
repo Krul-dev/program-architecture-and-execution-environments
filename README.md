@@ -39,4 +39,4 @@ Original documentation, educational materials, diagrams and repository-specific 
 
 This investigation belongs to the broader AI Context Management educational activity but does not authorize changes to its other repositories, StatHub Quarto Templates or the parallel Quarto/Pandoc/Lua investigation.
 
-Repository visibility has not yet been confirmed. Confirm it before publishing the repository.
+This repository is public. Verify that new contents are appropriate for publication, and that their licensing terms are established, before pushing them.
