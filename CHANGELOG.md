@@ -15,3 +15,4 @@ This document records significant changes to the Program Architecture and Execut
 - Organizational convention classifying repository resources primarily by purpose, with a dedicated `images/` directory for graphical resources of repository-wide relevance.
 - Conventions for self-contained investigations, distinguishing generated build artifacts from retained experimental evidence.
 - Component-specific licensing policy, applying CC BY 4.0 to original documentation, diagrams and AI context, and MIT to original software and automation.
+- CC BY 4.0 licensing of the StatHub reference diagrams, original work of Raul Gomez.

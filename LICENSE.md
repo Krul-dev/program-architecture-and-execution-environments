@@ -31,17 +31,21 @@ These defaults apply to original contents, both at the repository level and with
 | `tests/` | MIT |
 | `Makefile` and executable build scripts | MIT |
 | `results/` | According to the nature and provenance of the retained material |
-| `references/` | Applicable original licensing terms |
+| `references/diagram-examples/` | CC BY 4.0, by explicit declaration |
+| Other `references/` contents | Applicable original licensing terms |
 
 The nature and intended use of a resource, rather than its directory or file extension alone, determine its licensing classification. Executable software and automation resources remain under MIT even when located in documentation directories, and original documentation describing reference materials remains under CC BY 4.0.
 
 Explicit licensing declarations for particular resources supersede these defaults. Ambiguous or mixed-purpose resources require an explicit licensing decision and are not covered by a default until one is made.
 
+## Explicit declarations
+
+The six StatHub diagram examples under `references/diagram-examples/` are original work of Raul Gomez, developed outside this repository, and are licensed under CC BY 4.0. They remain among the references because their principal purpose is to serve as reference resources.
+
 ## External resources and provisioned context
 
 Third-party software, documentation, diagrams, data and other resources retain their applicable original licensing terms. Incorporation into this repository does not relicense them.
 
-- The StatHub diagram examples under `references/diagram-examples/` are not licensed by this policy. No terms for their republication have been established.
 - Locally provisioned AI-Context Packages, including those under `ai-context/personal-global/`, retain their own licenses.
 - Materials subject to institutional intellectual property obligations or publication agreements must respect those obligations.
 

@@ -33,10 +33,10 @@ The starter archive includes a locally provisioned copy of the core personal pac
 
 ## Licensing
 
-Original documentation, educational materials, diagrams and repository-specific AI context are licensed under [CC BY 4.0](LICENSES/CC-BY-4.0.md); original software, tests and build or automation scripts are licensed under [MIT](LICENSES/MIT.md). External resources, including the supplied StatHub diagram examples, retain their original terms. See the [licensing policy](LICENSE.md) for component defaults and exclusions.
+Original documentation, educational materials, diagrams and repository-specific AI context are licensed under [CC BY 4.0](LICENSES/CC-BY-4.0.md); original software, tests and build or automation scripts are licensed under [MIT](LICENSES/MIT.md). The StatHub diagram examples are also licensed under CC BY 4.0. External resources retain their original terms. See the [licensing policy](LICENSE.md) for component defaults and exclusions.
 
 ## Scope and publication
 
 This investigation belongs to the broader AI Context Management educational activity but does not authorize changes to its other repositories, StatHub Quarto Templates or the parallel Quarto/Pandoc/Lua investigation.
 
-Repository visibility has not yet been confirmed. Confirm it, along with the terms applicable to reference material, before publishing the repository.
+Repository visibility has not yet been confirmed. Confirm it before publishing the repository.
