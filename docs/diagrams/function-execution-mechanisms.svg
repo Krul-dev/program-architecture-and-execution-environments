@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="475" viewBox="0 0 720 475"><title>Technological realization of function execution</title><desc>Comparative perspective across execution architectures</desc>
+<defs><marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L7 4 L0 8" fill="none" stroke="#53606B" stroke-width="1.5"/></marker></defs>
+<rect x="0" y="0" width="720" height="475" fill="#FFFFFF"/>
+<rect x="0" y="0" width="720" height="12" fill="#082653"/>
+<rect x="0" y="12" width="720" height="6" fill="#00B9C9"/>
+<text x="30" y="52" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#082653" text-anchor="start">Technological realization of function execution</text>
+<text x="30" y="75" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#53606B" text-anchor="start">Comparative perspective across execution architectures</text>
+<rect x="30" y="102" width="205" height="32" fill="#082653"/>
+<rect x="285" y="102" width="405" height="32" fill="#082653"/>
+<text x="132.5" y="123" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">Language-level activity</text>
+<text x="487.5" y="123" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">Implementation mechanisms</text>
+<rect x="30" y="149" width="205" height="62" fill="#FFFFFF" stroke="#A8B3BF"/>
+<text x="132.5" y="175.0" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#082653" text-anchor="middle">C</text>
+<text x="132.5" y="195.0" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#53606B" text-anchor="middle">Function call</text>
+<rect x="285" y="149" width="405" height="62" fill="#F0F5FA" stroke="#A8B3BF"/>
+<text x="303" y="167" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#082653" text-anchor="start">Native execution</text>
+<text x="303" y="185" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#53606B" text-anchor="start">ABI, registers, native stack</text>
+<text x="303" y="200" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#53606B" text-anchor="start">and machine instructions</text>
+<path d="M235 180 H285" stroke="#53606B" stroke-width="1.6" fill="none" marker-end="url(#arr)"/>
+<rect x="30" y="225" width="205" height="62" fill="#FFFFFF" stroke="#A8B3BF"/>
+<text x="132.5" y="251.0" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#082653" text-anchor="middle">Lua</text>
+<text x="132.5" y="271.0" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#53606B" text-anchor="middle">Function call</text>
+<rect x="285" y="225" width="405" height="62" fill="#F0F5FA" stroke="#A8B3BF"/>
+<text x="303" y="243" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#082653" text-anchor="start">Lua virtual machine</text>
+<text x="303" y="261" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#53606B" text-anchor="start">Closures, virtual registers, call information</text>
+<text x="303" y="276" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#53606B" text-anchor="start">and virtual machine instructions</text>
+<path d="M235 256 H285" stroke="#53606B" stroke-width="1.6" fill="none" marker-end="url(#arr)"/>
+<rect x="30" y="301" width="205" height="62" fill="#FFFFFF" stroke="#A8B3BF"/>
+<text x="132.5" y="327.0" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#082653" text-anchor="middle">Python</text>
+<text x="132.5" y="347.0" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#53606B" text-anchor="middle">Function call</text>
+<rect x="285" y="301" width="405" height="62" fill="#F0F5FA" stroke="#A8B3BF"/>
+<text x="303" y="319" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#082653" text-anchor="start">CPython runtime</text>
+<text x="303" y="337" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#53606B" text-anchor="start">Function objects, execution frames</text>
+<text x="303" y="352" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#53606B" text-anchor="start">and interpreter mechanisms</text>
+<path d="M235 332 H285" stroke="#53606B" stroke-width="1.6" fill="none" marker-end="url(#arr)"/>
+<rect x="30" y="377" width="205" height="62" fill="#FFFFFF" stroke="#A8B3BF"/>
+<text x="132.5" y="403.0" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#082653" text-anchor="middle">Java</text>
+<text x="132.5" y="423.0" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#53606B" text-anchor="middle">Method invocation</text>
+<rect x="285" y="377" width="405" height="62" fill="#F0F5FA" stroke="#A8B3BF"/>
+<text x="303" y="395" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#082653" text-anchor="start">Java Virtual Machine</text>
+<text x="303" y="413" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#53606B" text-anchor="start">JVM frames, invocation instructions,</text>
+<text x="303" y="428" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#53606B" text-anchor="start">interpreted or compiled execution</text>
+<path d="M235 408 H285" stroke="#53606B" stroke-width="1.6" fill="none" marker-end="url(#arr)"/>
+<rect x="0" y="466" width="504" height="9" fill="#082653"/>
+<rect x="504" y="466" width="144" height="9" fill="#0750E5"/>
+<rect x="648" y="466" width="72" height="9" fill="#00B9C9"/>
+</svg>

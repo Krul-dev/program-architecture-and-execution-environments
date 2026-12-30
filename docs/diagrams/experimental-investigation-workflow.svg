@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="680" viewBox="0 0 720 680"><title>Experimental investigation workflow</title><desc>From conceptual understanding to technological evidence</desc>
+<defs><marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L7 4 L0 8" fill="none" stroke="#53606B" stroke-width="1.5"/></marker></defs>
+<rect x="0" y="0" width="720" height="680" fill="#FFFFFF"/>
+<rect x="0" y="0" width="720" height="12" fill="#082653"/>
+<rect x="0" y="12" width="720" height="6" fill="#00B9C9"/>
+<text x="30" y="52" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#082653" text-anchor="start">Experimental investigation workflow</text>
+<text x="30" y="75" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#53606B" text-anchor="start">From conceptual understanding to technological evidence</text>
+<rect x="180" y="102" width="480" height="64" fill="#F0F5FA" stroke="#A8B3BF"/>
+<text x="420.0" y="129.0" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#082653" text-anchor="middle">Conceptual model</text>
+<text x="420.0" y="149.0" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#53606B" text-anchor="middle">Establish the expected technological mechanism</text>
+<path d="M420 166 V193" stroke="#53606B" stroke-width="1.6" fill="none" marker-end="url(#arr)"/>
+<rect x="180" y="193" width="480" height="64" fill="#F0F5FA" stroke="#A8B3BF"/>
+<text x="420.0" y="220.0" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#082653" text-anchor="middle">Experimental design</text>
+<text x="420.0" y="240.0" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#53606B" text-anchor="middle">Construct a minimal and reproducible experiment</text>
+<path d="M420 257 V284" stroke="#53606B" stroke-width="1.6" fill="none" marker-end="url(#arr)"/>
+<rect x="180" y="284" width="480" height="64" fill="#F0F5FA" stroke="#A8B3BF"/>
+<text x="420.0" y="311.0" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#082653" text-anchor="middle">Prediction</text>
+<text x="420.0" y="331.0" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#53606B" text-anchor="middle">Identify the expected observations</text>
+<path d="M420 348 V375" stroke="#53606B" stroke-width="1.6" fill="none" marker-end="url(#arr)"/>
+<rect x="180" y="375" width="480" height="64" fill="#F0F5FA" stroke="#A8B3BF"/>
+<text x="420.0" y="402.0" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#082653" text-anchor="middle">Execution and observation</text>
+<text x="420.0" y="422.0" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#53606B" text-anchor="middle">Collect technological evidence</text>
+<path d="M420 439 V466" stroke="#53606B" stroke-width="1.6" fill="none" marker-end="url(#arr)"/>
+<rect x="180" y="466" width="480" height="64" fill="#F0F5FA" stroke="#A8B3BF"/>
+<text x="420.0" y="493.0" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#082653" text-anchor="middle">Interpretation</text>
+<text x="420.0" y="513.0" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#53606B" text-anchor="middle">Compare observations with predictions</text>
+<path d="M420 530 V557" stroke="#53606B" stroke-width="1.6" fill="none" marker-end="url(#arr)"/>
+<rect x="180" y="557" width="480" height="64" fill="#F0F5FA" stroke="#A8B3BF"/>
+<text x="420.0" y="584.0" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#082653" text-anchor="middle">Consolidation</text>
+<text x="420.0" y="604.0" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#53606B" text-anchor="middle">Document the resulting understanding</text>
+<path d="M180 498 H28 V134 H180" stroke="#53606B" stroke-width="1.6" fill="none" marker-end="url(#arr)" stroke-dasharray="6 4"/>
+<text x="100" y="286" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#53606B" text-anchor="middle">Conditional</text>
+<text x="100" y="304" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#53606B" text-anchor="middle">reconsideration</text>
+<text x="100" y="322" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#53606B" text-anchor="middle">of the</text>
+<text x="100" y="340" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#53606B" text-anchor="middle">conceptual model</text>
+<path d="M180 644 H215" stroke="#53606B" stroke-width="1.6" fill="none"/>
+<text x="225" y="648" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#53606B" text-anchor="start">Ordinary progression</text>
+<path d="M410 644 H445" stroke="#53606B" stroke-width="1.6" fill="none" stroke-dasharray="6 4"/>
+<text x="455" y="648" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#53606B" text-anchor="start">Conditional reconsideration</text>
+<rect x="0" y="671" width="504" height="9" fill="#082653"/>
+<rect x="504" y="671" width="144" height="9" fill="#0750E5"/>
+<rect x="648" y="671" width="72" height="9" fill="#00B9C9"/>
+</svg>

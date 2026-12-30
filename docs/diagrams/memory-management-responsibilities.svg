@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="470" viewBox="0 0 720 470"><title>Memory management responsibilities</title><desc>Resource acquisition and internal memory management</desc>
+<defs><marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L7 4 L0 8" fill="none" stroke="#53606B" stroke-width="1.5"/></marker></defs>
+<rect x="0" y="0" width="720" height="470" fill="#FFFFFF"/>
+<rect x="0" y="0" width="720" height="12" fill="#082653"/>
+<rect x="0" y="12" width="720" height="6" fill="#00B9C9"/>
+<text x="30" y="52" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#082653" text-anchor="start">Memory management responsibilities</text>
+<text x="30" y="75" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#53606B" text-anchor="start">Resource acquisition and internal memory management</text>
+<rect x="30" y="101" width="660" height="48" fill="#082653"/>
+<text x="360" y="130" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">Host operating system</text>
+<rect x="30" y="205" width="660" height="203" fill="#F0F5FA" stroke="#A8B3BF"/>
+<text x="48" y="228" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#082653" text-anchor="start">Program execution environment</text>
+<rect x="175" y="245" width="370" height="44" fill="#FFFFFF" stroke="#A8B3BF"/>
+<text x="360.0" y="272.0" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#082653" text-anchor="middle">Internal memory allocator</text>
+<path d="M360 149 V245" stroke="#53606B" stroke-width="1.6" fill="none" marker-end="url(#arr)"/>
+<text x="382" y="180" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#53606B" text-anchor="start">Memory resource acquisition</text>
+<path d="M360 289 V337" stroke="#53606B" stroke-width="1.6" fill="none" marker-end="url(#arr)"/>
+<text x="375" y="315" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#53606B" text-anchor="start">Internal memory management</text>
+<rect x="70.0" y="337" width="72.5" height="34" fill="#0750E5" stroke="#A8B3BF"/>
+<rect x="142.5" y="337" width="72.5" height="34" fill="#0750E5" stroke="#A8B3BF"/>
+<rect x="215.0" y="337" width="72.5" height="34" fill="#FFFFFF" stroke="#A8B3BF"/>
+<rect x="287.5" y="337" width="72.5" height="34" fill="#0750E5" stroke="#A8B3BF"/>
+<rect x="360.0" y="337" width="72.5" height="34" fill="#FFFFFF" stroke="#A8B3BF"/>
+<rect x="432.5" y="337" width="72.5" height="34" fill="#FFFFFF" stroke="#A8B3BF"/>
+<rect x="505.0" y="337" width="72.5" height="34" fill="#0750E5" stroke="#A8B3BF"/>
+<rect x="577.5" y="337" width="72.5" height="34" fill="#0750E5" stroke="#A8B3BF"/>
+<text x="360" y="392" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#53606B" text-anchor="middle">Previously acquired memory resources</text>
+<rect x="70" y="425" width="18" height="18" fill="#0750E5" stroke="#A8B3BF"/>
+<text x="98" y="439" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#53606B" text-anchor="start">Allocated storage</text>
+<rect x="285" y="425" width="18" height="18" fill="#FFFFFF" stroke="#A8B3BF"/>
+<text x="313" y="439" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#53606B" text-anchor="start">Available storage</text>
+<rect x="0" y="461" width="504" height="9" fill="#082653"/>
+<rect x="504" y="461" width="144" height="9" fill="#0750E5"/>
+<rect x="648" y="461" width="72" height="9" fill="#00B9C9"/>
+</svg>

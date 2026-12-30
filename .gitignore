@@ -1,0 +1,18 @@
+# Locally provisioned personal context
+/ai-context/personal-global/
+
+# Temporary experiment artifacts (retain deliberate evidence separately)
+**/build/
+**/.scratch/
+**/__pycache__/
+*.pyc
+*.o
+*.so
+*.class
+*.luac
+a.out
+core
+core.[0-9]*
+.venv/
+.env
+.env.local

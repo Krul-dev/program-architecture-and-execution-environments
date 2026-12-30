@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="650" viewBox="0 0 720 650"><title>Architecture of the investigation</title><desc>Computer science foundations — Conceptual dependencies</desc>
+<defs><marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L7 4 L0 8" fill="none" stroke="#53606B" stroke-width="1.5"/></marker></defs>
+<rect x="0" y="0" width="720" height="650" fill="#FFFFFF"/>
+<rect x="0" y="0" width="720" height="12" fill="#082653"/>
+<rect x="0" y="12" width="720" height="6" fill="#00B9C9"/>
+<text x="30" y="52" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#082653" text-anchor="start">Architecture of the investigation</text>
+<text x="30" y="75" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#53606B" text-anchor="start">Computer science foundations — Conceptual dependencies</text>
+<rect x="150" y="104" width="420" height="78" fill="#F0F5FA" stroke="#A8B3BF"/>
+<rect x="150" y="104" width="420" height="30" fill="#082653"/>
+<text x="360.0" y="124" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">Area 0 — Hardware Foundations</text>
+<text x="360.0" y="154" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#53606B" text-anchor="middle">Processor, memory and instruction execution</text>
+<text x="360.0" y="171" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#53606B" text-anchor="middle">Common technological foundations</text>
+<rect x="150" y="214" width="420" height="86" fill="#F0F5FA" stroke="#A8B3BF"/>
+<rect x="150" y="214" width="420" height="30" fill="#082653"/>
+<text x="360.0" y="234" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">Area I — Native Execution</text>
+<text x="360.0" y="264" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#53606B" text-anchor="middle">C · Linux · x86-64</text>
+<text x="360.0" y="281" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#53606B" text-anchor="middle">Processes, ABI and system interfaces</text>
+<rect x="30" y="343" width="320" height="164" fill="#F0F5FA" stroke="#A8B3BF"/>
+<rect x="30" y="343" width="320" height="30" fill="#082653"/>
+<text x="190.0" y="363" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">Area II — Interpreters</text>
+<rect x="47" y="387" width="286" height="40" fill="#FFFFFF" stroke="#A8B3BF"/>
+<text x="190.0" y="402.0" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#082653" text-anchor="middle">Lua</text>
+<text x="190.0" y="422.0" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#53606B" text-anchor="middle">Compact virtual machine architecture</text>
+<rect x="47" y="450" width="286" height="40" fill="#FFFFFF" stroke="#A8B3BF"/>
+<text x="190.0" y="465.0" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#082653" text-anchor="middle">CPython</text>
+<text x="190.0" y="485.0" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#53606B" text-anchor="middle">Object model and runtime mechanisms</text>
+<rect x="370" y="343" width="320" height="164" fill="#F0F5FA" stroke="#A8B3BF"/>
+<rect x="370" y="343" width="320" height="30" fill="#082653"/>
+<text x="530.0" y="363" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">Area III — Managed Runtimes</text>
+<text x="530" y="401" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#082653" text-anchor="middle">Java / JVM</text>
+<text x="530" y="428" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#53606B" text-anchor="middle">Class loading and verification</text>
+<text x="530" y="449" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#53606B" text-anchor="middle">Runtime services</text>
+<text x="530" y="470" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#53606B" text-anchor="middle">Just-in-time compilation</text>
+<rect x="150" y="553" width="420" height="64" fill="#F0F5FA" stroke="#A8B3BF"/>
+<rect x="150" y="553" width="420" height="30" fill="#082653"/>
+<text x="360.0" y="573" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">Area IV — Comparative Synthesis</text>
+<text x="360.0" y="603" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#53606B" text-anchor="middle">Execution architectures and technological abstractions</text>
+<path d="M360 182 V214" stroke="#53606B" stroke-width="1.6" fill="none" marker-end="url(#arr)"/>
+<path d="M360 300 V321 H190 V343" stroke="#53606B" stroke-width="1.6" fill="none" marker-end="url(#arr)"/>
+<path d="M360 321 H530 V343" stroke="#53606B" stroke-width="1.6" fill="none" marker-end="url(#arr)"/>
+<path d="M190 427 V450" stroke="#53606B" stroke-width="1.6" fill="none" marker-end="url(#arr)"/>
+<path d="M190 507 V530 H530 V507" stroke="#53606B" stroke-width="1.6" fill="none"/>
+<path d="M360 530 V553" stroke="#53606B" stroke-width="1.6" fill="none" marker-end="url(#arr)"/>
+<rect x="0" y="641" width="504" height="9" fill="#082653"/>
+<rect x="504" y="641" width="144" height="9" fill="#0750E5"/>
+<rect x="648" y="641" width="72" height="9" fill="#00B9C9"/>
+</svg>

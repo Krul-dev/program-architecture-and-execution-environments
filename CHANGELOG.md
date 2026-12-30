@@ -1,0 +1,14 @@
+# Changelog
+
+This document records significant changes to the Program Architecture and Execution Environments investigation. Its format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). No versioning scheme has been established and no version has been released.
+
+## [Unreleased]
+
+### Added
+
+- Educational roadmap covering hardware foundations, native compiled programs, interpreted programs, managed runtime environments and a comparative architectural synthesis.
+- Investigation status record supporting continuity across working sessions.
+- Six roadmap diagrams, retained as reusable SVG sources.
+- AI context entry point, investigation brief, diagram conventions and manual provisioning instructions for the personal core package.
+- Conventions for investigation records and experimental evidence, with the starting notes for Milestone 0.1 — Processor architecture.
+- Six StatHub reference diagrams with a record of their provenance.
