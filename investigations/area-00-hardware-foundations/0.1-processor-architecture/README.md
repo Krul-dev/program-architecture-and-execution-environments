@@ -2,7 +2,18 @@
 
 This is the starting milestone of Area 0, Hardware Foundations. The aim is to understand fundamental processor state and native instruction execution sufficiently to support the investigation of Linux processes.
 
-**Status:** In progress. Investigation 0.1.1 — Instruction Set Architecture and Microarchitecture has begun. The reference processor has been identified; no instruction-execution experiment has been designed or executed.
+**Status:** In progress. Investigation 0.1.1 — Instruction Set Architecture and Microarchitecture and Investigation 0.1.2 — Processor Registers have begun. The reference processor has been identified; no instruction-execution experiment has been designed or executed.
+
+The following subjects remain pending within Investigation 0.1.2:
+
+- Overlapping register representations.
+- Effects of writing to registers of different widths.
+- Special-purpose registers.
+- Experimental inspection of architectural register state.
+
+## Conceptual reference
+
+[Processor Architecture](docs/processor-architecture.md) consolidates the knowledge accumulated throughout the milestone. It is developed incrementally and can be read independently of the investigative activities.
 
 ## Questions for discussion
 

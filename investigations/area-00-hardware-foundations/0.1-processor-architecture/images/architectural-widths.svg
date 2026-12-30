@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="650" viewBox="0 0 720 325" role="img"><title>Architectural widths</title><desc>Different architectural properties of the reference processor</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="7.5" refY="4" markerWidth="8" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L7.5 4 L0 8" stroke="#53606B" stroke-width="1.5" fill="none"/></marker></defs>
+<rect x="0" y="0" width="720" height="325" fill="#FFFFFF"/>
+<rect x="0" y="0" width="720" height="12" fill="#082653"/>
+<rect x="0" y="12" width="720" height="6" fill="#00B9C9"/>
+<text x="25" y="51" fill="#082653" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="700" text-anchor="start">Architectural widths</text>
+<text x="25" y="74" fill="#53606B" font-family="Arial, Liberation Sans, sans-serif" font-size="13" font-weight="400" text-anchor="start">Different architectural properties of the reference processor</text>
+<text x="25" y="100" fill="#082653" font-family="Arial, Liberation Sans, sans-serif" font-size="13" font-weight="700" text-anchor="start">General-purpose register</text>
+<rect x="25" y="108" width="590" height="28" fill="#F0F5FA" stroke="#A8B3BF"/>
+<rect x="25" y="108" width="590.0" height="28" fill="#0750E5"/>
+<text x="320.0" y="127" fill="#FFFFFF" font-family="Arial, Liberation Sans, sans-serif" font-size="13" font-weight="700" text-anchor="middle">64 bits</text>
+<text x="25" y="168" fill="#082653" font-family="Arial, Liberation Sans, sans-serif" font-size="13" font-weight="700" text-anchor="start">Virtual address width</text>
+<rect x="25" y="176" width="590" height="28" fill="#F0F5FA" stroke="#A8B3BF"/>
+<rect x="25" y="176" width="442.5" height="28" fill="#0750E5"/>
+<text x="246.25" y="195" fill="#FFFFFF" font-family="Arial, Liberation Sans, sans-serif" font-size="13" font-weight="700" text-anchor="middle">48 bits</text>
+<text x="25" y="236" fill="#082653" font-family="Arial, Liberation Sans, sans-serif" font-size="13" font-weight="700" text-anchor="start">Physical address width</text>
+<rect x="25" y="244" width="590" height="28" fill="#F0F5FA" stroke="#A8B3BF"/>
+<rect x="25" y="244" width="359.53125" height="28" fill="#0750E5"/>
+<text x="204.765625" y="263" fill="#FFFFFF" font-family="Arial, Liberation Sans, sans-serif" font-size="13" font-weight="700" text-anchor="middle">39 bits</text>
+<text x="25" y="293" fill="#53606B" font-family="Arial, Liberation Sans, sans-serif" font-size="11" font-weight="400" text-anchor="start">0 bits</text>
+<text x="615" y="293" fill="#53606B" font-family="Arial, Liberation Sans, sans-serif" font-size="11" font-weight="400" text-anchor="middle">64 bits</text>
+<rect x="0" y="316" width="504" height="9" fill="#082653"/>
+<rect x="504" y="316" width="144" height="9" fill="#0750E5"/>
+<rect x="648" y="316" width="72" height="9" fill="#00B9C9"/>
+</svg>

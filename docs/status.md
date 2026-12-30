@@ -20,7 +20,7 @@ This document records the current stage to support continuity across working ses
 
 ## Current activity
 
-**Milestone 0.1 — Processor architecture.** Establish the relationships between processor registers, instruction pointer, processor state, ISA and instruction execution. Begin with conceptual discussion and agree on a minimal manual experiment before running it.
+**Milestone 0.1 — Processor architecture.** Establish the relationships between processor registers, instruction pointer, processor state, ISA and instruction execution. Begin with conceptual discussion and agree on a minimal manual experiment before running it. Investigation 0.1.2 — Processor Registers is in progress; see the [milestone README](../investigations/area-00-hardware-foundations/0.1-processor-architecture/README.md) for its pending subjects.
 
 ## Pending decisions
 

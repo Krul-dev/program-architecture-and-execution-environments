@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="690" viewBox="0 0 720 345" role="img"><title>Processor hardware organization</title><desc>Simplified containment hierarchy — illustrative single-die package</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="7.5" refY="4" markerWidth="8" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L7.5 4 L0 8" stroke="#53606B" stroke-width="1.5" fill="none"/></marker></defs>
+<rect x="0" y="0" width="720" height="345" fill="#FFFFFF"/>
+<rect x="0" y="0" width="720" height="12" fill="#082653"/>
+<rect x="0" y="12" width="720" height="6" fill="#00B9C9"/>
+<text x="25" y="51" fill="#082653" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="700" text-anchor="start">Processor hardware organization</text>
+<text x="25" y="74" fill="#53606B" font-family="Arial, Liberation Sans, sans-serif" font-size="13" font-weight="400" text-anchor="start">Simplified containment hierarchy — illustrative single-die package</text>
+<rect x="25" y="96" width="670" height="220" fill="#F0F5FA" stroke="#A8B3BF"/>
+<rect x="25" y="96" width="670" height="30" fill="#082653"/>
+<text x="360.0" y="116" fill="#FFFFFF" font-family="Arial, Liberation Sans, sans-serif" font-size="14" font-weight="700" text-anchor="middle">Processor package</text>
+<rect x="45" y="141" width="630" height="157" fill="#FFFFFF" stroke="#A8B3BF"/>
+<text x="360" y="164" fill="#082653" font-family="Arial, Liberation Sans, sans-serif" font-size="14" font-weight="700" text-anchor="middle">Processor die</text>
+<rect x="60" y="179" width="144" height="60" fill="#F0F5FA" stroke="#A8B3BF"/>
+<text x="132.0" y="214.0" fill="#082653" font-family="Arial, Liberation Sans, sans-serif" font-size="14" font-weight="700" text-anchor="middle">Core 1</text>
+<rect x="212" y="179" width="144" height="60" fill="#F0F5FA" stroke="#A8B3BF"/>
+<text x="284.0" y="214.0" fill="#082653" font-family="Arial, Liberation Sans, sans-serif" font-size="14" font-weight="700" text-anchor="middle">Core 2</text>
+<rect x="364" y="179" width="144" height="60" fill="#F0F5FA" stroke="#A8B3BF"/>
+<text x="436.0" y="214.0" fill="#082653" font-family="Arial, Liberation Sans, sans-serif" font-size="14" font-weight="700" text-anchor="middle">Core 3</text>
+<rect x="516" y="179" width="144" height="60" fill="#F0F5FA" stroke="#A8B3BF"/>
+<text x="588.0" y="214.0" fill="#082653" font-family="Arial, Liberation Sans, sans-serif" font-size="14" font-weight="700" text-anchor="middle">Core 4</text>
+<rect x="60" y="251" width="600" height="32" fill="#F0F5FA" stroke="#A8B3BF"/>
+<text x="360" y="271" fill="#53606B" font-family="Arial, Liberation Sans, sans-serif" font-size="13" font-weight="400" text-anchor="middle">Other hardware resources and interconnections</text>
+<rect x="0" y="336" width="504" height="9" fill="#082653"/>
+<rect x="504" y="336" width="144" height="9" fill="#0750E5"/>
+<rect x="648" y="336" width="72" height="9" fill="#00B9C9"/>
+</svg>

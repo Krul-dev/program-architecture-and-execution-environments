@@ -219,6 +219,10 @@ Use established computer science terminology whenever possible. When proposing a
 
 Use Markdown as the default format for investigation notes and experimental reports. Follow the [approved diagram conventions](diagram-conventions.md), which supersede the original Section 6.
 
+Each milestone should ordinarily maintain a consolidated conceptual reference document, incrementally developed as the investigation progresses. Its organization should be determined by the conceptual relationships and intended use of the accumulated knowledge, rather than necessarily reproducing the chronological organization of the investigative activities. Experimental evidence and graphical resources should remain separately organized and be referenced from the conceptual document when appropriate.
+
+This is a default organizational convention, not a prohibition against maintaining multiple reference documents when the scope or complexity of a milestone justifies them.
+
 ## 7. Relationship with other investigations
 
 This educational investigation is independent of the StatHub Quarto Templates implementation, the Portable AI Context Framework development roadmap, and the Quarto, Pandoc and Lua document processing investigation. They may benefit from shared intellectual resources, but work here does not authorize changes to their roadmaps, repositories or architectural decisions.

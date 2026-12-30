@@ -19,3 +19,5 @@ This document records significant changes to the Program Architecture and Execut
 - Reference processor information for the experimental host, retained as the first experimental evidence.
 - Convention for representing textual experimental evidence in Markdown documents.
 - Observed processor topology of the experimental host, with a diagram relating physical cores to logical CPUs.
+- Consolidated conceptual reference for processor architecture, with supporting diagrams.
+- Convention for maintaining a consolidated conceptual reference document for each milestone.

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="630" viewBox="0 0 720 315" role="img"><title>Responsibilities governing register usage</title><desc>Architectural requirements, interoperability conventions and implementation choices</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="7.5" refY="4" markerWidth="8" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L7.5 4 L0 8" stroke="#53606B" stroke-width="1.5" fill="none"/></marker></defs>
+<rect x="0" y="0" width="720" height="315" fill="#FFFFFF"/>
+<rect x="0" y="0" width="720" height="12" fill="#082653"/>
+<rect x="0" y="12" width="720" height="6" fill="#00B9C9"/>
+<text x="25" y="51" fill="#082653" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="700" text-anchor="start">Responsibilities governing register usage</text>
+<text x="25" y="74" fill="#53606B" font-family="Arial, Liberation Sans, sans-serif" font-size="13" font-weight="400" text-anchor="start">Architectural requirements, interoperability conventions and implementation choices</text>
+<rect x="25" y="100" width="670" height="54" fill="#F0F5FA" stroke="#A8B3BF"/>
+<text x="40" y="121" fill="#082653" font-family="Arial, Liberation Sans, sans-serif" font-size="14" font-weight="700" text-anchor="start">Instruction Set Architecture</text>
+<text x="40" y="139" fill="#53606B" font-family="Arial, Liberation Sans, sans-serif" font-size="12" font-weight="400" text-anchor="start">Architecturally specified instruction behavior</text>
+<rect x="454" y="110" width="225" height="34" fill="#FFFFFF" stroke="#A8B3BF"/>
+<text x="566.5" y="131" fill="#082653" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="400" text-anchor="middle">PUSH → RSP</text>
+<rect x="25" y="165" width="670" height="54" fill="#F0F5FA" stroke="#A8B3BF"/>
+<text x="40" y="186" fill="#082653" font-family="Arial, Liberation Sans, sans-serif" font-size="14" font-weight="700" text-anchor="start">Application Binary Interface</text>
+<text x="40" y="204" fill="#53606B" font-family="Arial, Liberation Sans, sans-serif" font-size="12" font-weight="400" text-anchor="start">Conventions supporting binary interoperability</text>
+<rect x="454" y="175" width="225" height="34" fill="#FFFFFF" stroke="#A8B3BF"/>
+<text x="566.5" y="196" fill="#082653" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="400" text-anchor="middle">Argument 1 → RDI</text>
+<rect x="25" y="230" width="670" height="54" fill="#F0F5FA" stroke="#A8B3BF"/>
+<text x="40" y="251" fill="#082653" font-family="Arial, Liberation Sans, sans-serif" font-size="14" font-weight="700" text-anchor="start">Program implementation</text>
+<text x="40" y="269" fill="#53606B" font-family="Arial, Liberation Sans, sans-serif" font-size="12" font-weight="400" text-anchor="start">Register selection within applicable constraints</text>
+<rect x="454" y="240" width="225" height="34" fill="#FFFFFF" stroke="#A8B3BF"/>
+<text x="566.5" y="261" fill="#082653" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="400" text-anchor="middle">Intermediate value → RBX</text>
+<rect x="0" y="306" width="504" height="9" fill="#082653"/>
+<rect x="504" y="306" width="144" height="9" fill="#0750E5"/>
+<rect x="648" y="306" width="72" height="9" fill="#00B9C9"/>
+</svg>
