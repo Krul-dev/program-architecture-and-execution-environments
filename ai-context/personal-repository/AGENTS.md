@@ -8,4 +8,5 @@ Read [investigation-brief.md](investigation-brief.md) and [diagram-conventions.m
 - When the user approves documentation of a result, retain the relevant notes, experimental sources, evidence and references using the conventions in investigations/README.md.
 - Generate inline SVG diagrams when they materially improve understanding. Save reusable SVG source when requested, using the adopted conventions and examples under references/diagram-examples/.
 - Place new resources according to the organizational convention in the root [README.md](../../README.md#repository-organization); keep milestone-specific resources, including diagrams, within the corresponding directory under investigations/, following investigations/README.md, and reserve the root images/ for diagrams of repository-wide relevance.
+- Apply the licensing policy in the root [LICENSE.md](../../LICENSE.md). Report ambiguous, mixed-purpose or externally sourced resources for an explicit decision rather than assigning a license.
 - Keep other investigations independent. Obtain approval before transferring context back to authoritative personal or organizational sources.

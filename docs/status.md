@@ -26,6 +26,6 @@ This document records the current stage to support continuity across working ses
 - Confirm the proposed repository structure, name, and visibility.
 - Determine the actual experimental host configuration and tool versions before drawing implementation-specific conclusions.
 - Select exact Lua, CPython and JDK/HotSpot versions when relevant.
-- Decide licensing/publication of new investigation resources when necessary.
+- Establish the terms applicable to the supplied StatHub diagram examples before publication.
 
 No experimental observations or milestone completions have yet been recorded.

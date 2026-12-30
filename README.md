@@ -20,6 +20,7 @@ Resources are classified primarily according to their purpose, and secondarily a
 | `ai-context/personal-global/` | Locally provisioned Core Personal AI-Context Package; not tracked in Git. |
 | [investigations/](investigations/README.md) | Individual investigations: self-contained units holding their own documentation, images, source code and evidence. |
 | [references/](references/README.md) | Intellectual resources obtained from other sources or activities, with their provenance. |
+| [LICENSE.md](LICENSE.md) | Component-specific licensing policy. |
 
 ## Getting started
 
@@ -30,8 +31,12 @@ Resources are classified primarily according to their purpose, and secondarily a
 
 The starter archive includes a locally provisioned copy of the core personal package. If working from Git instead, [provision it manually](ai-context/README.md). No package manager or build system is required.
 
+## Licensing
+
+Original documentation, educational materials, diagrams and repository-specific AI context are licensed under [CC BY 4.0](LICENSES/CC-BY-4.0.md); original software, tests and build or automation scripts are licensed under [MIT](LICENSES/MIT.md). External resources, including the supplied StatHub diagram examples, retain their original terms. See the [licensing policy](LICENSE.md) for component defaults and exclusions.
+
 ## Scope and publication
 
 This investigation belongs to the broader AI Context Management educational activity but does not authorize changes to its other repositories, StatHub Quarto Templates or the parallel Quarto/Pandoc/Lua investigation.
 
-Repository visibility and licensing of new investigation material have not yet been decided. The bundled personal package retains its own license and attribution. Confirm the intended visibility and licensing before publishing the repository or redistributing reference material.
+Repository visibility has not yet been confirmed. Confirm it, along with the terms applicable to reference material, before publishing the repository.

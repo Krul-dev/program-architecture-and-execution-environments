@@ -19,6 +19,8 @@ An investigation may contain the following components. Apart from the `README.md
 | `build/` | Generated compilation artifacts and intermediate build products; not tracked in Git. |
 | `Makefile` | Reproducible compilation and experimental automation, when appropriate. |
 
+The [licensing policy](../LICENSE.md) establishes the default license of each component.
+
 ## Investigation records
 
 Each milestone starts with a README.md identifying its purpose, prerequisites, conceptual questions and current state. Use Markdown for explanatory notes and experimental reports.
