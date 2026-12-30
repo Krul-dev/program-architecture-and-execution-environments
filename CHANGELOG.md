@@ -12,4 +12,5 @@ This document records significant changes to the Program Architecture and Execut
 - AI context entry point, investigation brief, diagram conventions and manual provisioning instructions for the personal core package.
 - Conventions for investigation records and experimental evidence, with the starting notes for Milestone 0.1 — Processor architecture.
 - Six StatHub reference diagrams with a record of their provenance.
-- Organizational convention classifying repository resources primarily by purpose, with a dedicated `images/` directory for graphical resources developed within the investigation.
+- Organizational convention classifying repository resources primarily by purpose, with a dedicated `images/` directory for graphical resources of repository-wide relevance.
+- Conventions for self-contained investigations, distinguishing generated build artifacts from retained experimental evidence.

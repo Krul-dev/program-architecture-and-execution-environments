@@ -1,8 +1,10 @@
 # Locally provisioned personal context
 /ai-context/personal-global/
 
+# Generated build artifacts
+build/
+
 # Temporary experiment artifacts (retain deliberate evidence separately)
-**/build/
 **/.scratch/
 **/__pycache__/
 *.pyc

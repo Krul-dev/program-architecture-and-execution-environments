@@ -11,14 +11,14 @@ Resources are classified primarily according to their purpose, and secondarily a
 | Path | Purpose |
 |---|---|
 | [AGENTS.md](AGENTS.md) | Entry point for AI collaborators and context initialization. |
-| `docs/` | Textual documentation concerning the investigation. |
+| `docs/` | Textual documentation concerning the investigation as a whole. |
 | [docs/roadmap.md](docs/roadmap.md) | Accepted progression of areas and milestones. |
 | [docs/status.md](docs/status.md) | Current investigation status and next activity. |
-| `images/` | Graphical intellectual resources developed within the investigation, organized into subdirectories according to their conceptual scope or purpose. |
+| `images/` | Graphical intellectual resources of repository-wide relevance, organized into subdirectories according to their conceptual scope or purpose. |
 | [images/roadmap/](images/roadmap/README.md) | Reusable roadmap diagrams. |
 | [ai-context/personal-repository/](ai-context/personal-repository/README.md) | Investigation-specific instructions and established conceptual distinctions. |
 | `ai-context/personal-global/` | Locally provisioned Core Personal AI-Context Package; not tracked in Git. |
-| [investigations/](investigations/README.md) | Milestone-specific notes, experiments and evidence. |
+| [investigations/](investigations/README.md) | Individual investigations: self-contained units holding their own documentation, images, source code and evidence. |
 | [references/](references/README.md) | Intellectual resources obtained from other sources or activities, with their provenance. |
 
 ## Getting started
