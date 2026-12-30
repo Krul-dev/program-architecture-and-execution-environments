@@ -306,6 +306,84 @@ Program implementations make decisions within the constraints established by the
 
 Not every convention encountered in assembly code is therefore a requirement imposed by the processor.
 
+
+### 5.6. Overlapping register designations
+
+In x86-64, different register names may designate overlapping portions of a general-purpose register. These designations do not identify independent storage resources.
+
+| Designation | Bits of RAX | Width |
+|---|---|---:|
+| RAX | 63–0 | 64 |
+| EAX | 31–0 | 32 |
+| AX | 15–0 | 16 |
+| AH | 15–8 | 8 |
+| AL | 7–0 | 8 |
+
+For example, if RAX contains `0x123456789ABCDEF0`, the corresponding representations are EAX = `0x9ABCDEF0`, AX = `0xDEF0`, AH = `0xDE` and AL = `0xF0`. Reading these portions does not modify the register.
+
+| 64-bit | 32-bit | 16-bit | Low byte | High byte |
+|---|---|---|---|---|
+| RAX | EAX | AX | AL | AH |
+| RBX | EBX | BX | BL | BH |
+| RCX | ECX | CX | CL | CH |
+| RDX | EDX | DX | DL | DH |
+| RSI | ESI | SI | SIL | — |
+| RDI | EDI | DI | DIL | — |
+| RBP | EBP | BP | BPL | — |
+| RSP | ESP | SP | SPL | — |
+| R8–R15 | R8D–R15D | R8W–R15W | R8B–R15B | — |
+
+These designations reflect the historical evolution of x86 and permit operations with different operand widths. The legacy high-byte registers have encoding restrictions when a REX prefix is present.
+
+### 5.7. Effects of partial register writes
+
+In 64-bit mode, ordinary writes to 8-bit and 16-bit general-purpose register destinations preserve the remaining bits. Writes to 32-bit general-purpose register destinations establish a 32-bit result and clear the upper 32 bits of the corresponding 64-bit register.
+
+The following sequence was executed in the reference environment:
+
+| Instruction executed | Observed RAX (hexadecimal) |
+|---|---|
+| `movabsq $0x123456789ABCDEF0, %rax` | `123456789ABCDEF0` |
+| `movb $0x11, %al` | `123456789ABCDE11` |
+| `movb $0x22, %ah` | `123456789ABC2211` |
+| `movw $0x3344, %ax` | `123456789ABC3344` |
+| `movl $0x55667788, %eax` | `0000000055667788` |
+
+![Observed register writes](../images/observed-register-writes.svg)
+
+The last operation is therefore not simply a replacement of the lower 32 bits. Its zero-extension behavior is specified by the ISA. The observations are consistent with these architectural rules; they are not a proof for every possible instruction or implementation.
+
+The procedure and original observations are retained in [E1 — Register Writes](../results/e1-register-writes.md).
+
+### 5.8. Instruction pointer
+
+RIP is the 64-bit instruction pointer in x86-64. At an ordinary instruction boundary, its contents designate the virtual address at which instruction execution is to continue. RIP contains an address, not the instruction encoding itself.
+
+For a successfully completed sequential instruction beginning at address $a$ and having length $\ell$ bytes, the next instruction address is $a+\ell$. Control-transfer instructions can establish a different next address. Exceptions may preserve the address of a faulting instruction for possible retry.
+
+The address used during execution must be distinguished from the offset of the instruction in an executable file.
+
+### 5.9. Status and control flags
+
+RFLAGS contains architectural flags with status, control and system-related functions. The following status flags are relevant to arithmetic and comparison operations:
+
+| Flag | Bit | Interpretation for ordinary addition |
+|---|---:|---|
+| CF | 0 | Carry out of the operand width |
+| PF | 2 | Even parity of the low result byte |
+| AF | 4 | Carry across the low four-bit boundary |
+| ZF | 6 | Result is zero |
+| SF | 7 | Most significant bit of the result |
+| OF | 11 | Signed overflow |
+
+The precise effect on flags depends on the instruction. For example, MOV does not modify these arithmetic status flags, whereas ADD establishes them according to its result.
+
+For an eight-bit addition, `0xFF + 0x01` produces `0x00` with CF = 1 and OF = 0. In contrast, `0x7F + 0x01` produces `0x80` with CF = 0 and OF = 1. The same operation establishes both flags; the processor need not select a signed or unsigned interpretation before performing the addition.
+
+Comparison instructions such as CMP establish flags from a subtraction without retaining the subtraction result in the destination. Conditional control-transfer instructions can use these flags to determine the next instruction address.
+
+These examples describe architectural behavior. Experimental verification of flag transformations remains pending (E3).
+
 ## 6. Machine Instructions and Architectural State
 
 ### 6.1. Instructions as state transformations
@@ -341,9 +419,200 @@ The table represents only selected components of architectural state. Other effe
 
 The example is conceptual and does not constitute experimental evidence of execution.
 
+
+### 6.2. Assembly notation and machine encoding
+
+Assembly notation is a symbolic representation of machine instructions. An assembler translates that notation into machine encodings, subject to the target ISA and assembler conventions.
+
+For example, the instruction `movw $0x3344, %ax` was encoded in our executable as `66 b8 44 33`. Its architectural effect is to establish AX = `0x3344` while preserving the remaining bits of RAX.
+
+The encoding, symbolic notation and architectural effect are distinct. A processor interprets the encoding; it does not interpret the assembly source text.
+
+### 6.3. Instruction lengths and sequential execution
+
+Unlike architectures with fixed-width instruction encodings, x86-64 supports variable-length instructions. The following encodings and addresses were observed in the reference executable:
+
+| Virtual address | Assembly instruction | Encoding (hexadecimal) | Length (bytes) |
+|---|---|---|---:|
+| `0x401000` | `movabsq $0x123456789ABCDEF0, %rax` | `48 b8 f0 de bc 9a 78 56 34 12` | 10 |
+| `0x40100a` | `movb $0x11, %al` | `b0 11` | 2 |
+| `0x40100c` | `movb $0x22, %ah` | `b4 22` | 2 |
+| `0x40100e` | `movw $0x3344, %ax` | `66 b8 44 33` | 4 |
+| `0x401012` | `movl $0x55667788, %eax` | `b8 88 77 66 55` | 5 |
+| `0x401017` | `movq $60, %rax` | `48 c7 c0 3c 00 00 00` | 7 |
+| `0x40101e` | `movq $0, %rdi` | `48 c7 c7 00 00 00 00` | 7 |
+| `0x401025` | `syscall` | `0f 05` | 2 |
+
+The first seven instructions were observed to advance RIP by their respective lengths. The final instruction terminated the process through a Linux system call, so no subsequent user-space instruction pointer was observed.
+
+![Observed sequential instruction execution](../images/observed-sequential-instruction-execution.svg)
+
+These particular encodings are observed assembler choices, not a claim that every equivalent assembly instruction has a unique encoding. Nonsequential execution through an explicit jump remains to be investigated experimentally in E2.
+
+### 6.4. Byte order in instruction operands
+
+The immediate operand of the first instruction occupies eight bytes, in increasing address order:
+
+```text
+f0 de bc 9a 78 56 34 12
+```
+
+These bytes represent `0x123456789ABCDEF0` in little-endian order: the least significant byte occupies the lowest address. More generally, an unsigned value represented by $n$ bytes $b_0,\ldots,b_{n-1}$ in increasing address order is $\sum_{i=0}^{n-1}b_i256^i$ under this convention.
+
+Endianness concerns the representation of multibyte values, not reversal of an entire instruction encoding. The observations are consistent with the little-endian capability reported by `lscpu`.
+
+### 6.5. Explicit and implicit architectural effects
+
+An instruction may access resources that are not explicitly named in its assembly operands. For example, `addq %rbx, %rax` explicitly reads RBX and reads and writes RAX; it also modifies arithmetic status flags and ordinarily advances RIP. A description restricted to the explicit operands is not a complete description of architectural state transformation.
+
+The experimental evidence for sequential execution is retained in [E2 — Sequential Instruction Execution](../results/e2-sequential-instruction-execution.md).
+
+## 7. Native Programs and Their Execution Environments
+
+This section introduces concepts encountered during the processor experiments. Their systematic investigation belongs to Area I of the roadmap.
+
+### 7.1. Program representations and processes
+
+An assembly source file, a relocatable object file and an executable file are different program representations. A process is an operating-system-managed execution entity, with an execution state and access to resources. Multiple processes may execute the same executable without sharing their entire execution state.
+
+In the reference experiment, GNU `as` assembled `src/register-writes.s` into `build/register-writes.o`; GNU `ld` constructed `build/register-writes`. Linux established the process execution environment. The GNU Debugger (GDB) allowed inspection and modification of the stopped process's architectural state.
+
+GDB's `starti` starts a new execution and stops at its first machine instruction. For our standalone executable this was `_start`; dynamically linked executables may initially execute loader instructions instead. The debugger's inferior is its managed execution entity, distinct from the persistent executable and from the debugger process itself.
+
+### 7.2. Executable file layout and virtual addresses
+
+ELF (Executable and Linkable Format) describes executable contents and loading requirements. The linker assigns virtual addresses according to its configuration. Linux establishes mappings from the executable's loadable program headers. ELF sections organize contents for linking and related purposes; segments describe loading and other runtime requirements. They are not necessarily in one-to-one correspondence.
+
+Our executable was an ELF64 ET_EXEC file with entry point `0x401000`. The default GNU linker script used `0x400000` as the text-segment base and placed executable code after header placement and alignment. These addresses are linker choices, not x86-64 architectural requirements.
+
+The observed loadable program headers were:
+
+| File offset | Virtual address | File size | Memory size | Flags |
+|---|---|---:|---:|---|
+| `0x0000` | `0x400000` | 400 | 400 | R |
+| `0x1000` | `0x401000` | 39 | 39 | R E |
+| `0x2000` | `0x402000` | 48 | 48 | R |
+
+File offsets identify positions in a file; virtual addresses identify positions in a process address space. The physical-address field in these ELF headers does not identify the actual physical RAM locations of the loaded program.
+
+The first segment contains the ELF and program headers, the second contains `.text`, and the third contains `.note.gnu.property`. The latter is also described by NOTE and GNU_PROPERTY program headers. These descriptions do not imply additional copies of the bytes. GNU_STACK communicates stack permission requirements rather than specifying a loadable stack region; the source `.note.GNU-stack` marker is distinct from `.note.gnu.property`.
+
+### 7.3. File-backed mappings and page granularity
+
+Linux ordinarily establishes file-backed mappings rather than explicitly copying every segment into private physical storage at program startup. Physical backing may be established on demand. The processor performs address translation using operating-system-managed translation structures.
+
+For the observed executable, each of the three loadable segments corresponds to a 4096-byte mapping:
+
+| Virtual interval (end exclusive) | File offset | Permissions |
+|---|---|---|
+| `0x400000–0x401000` | `0x0000` | `r--p` |
+| `0x401000–0x402000` | `0x1000` | `r-xp` |
+| `0x402000–0x403000` | `0x2000` | `r--p` |
+
+Here `r`, `w` and `x` designate read, write and execute permissions; `p` designates a private mapping, not necessarily exclusive physical backing.
+
+![ELF loadable segments and mappings](../images/elf-loadable-segments-and-mappings.svg)
+
+If a file-backed region begins at file offset $o$ and virtual address $a$, corresponding bytes within that region have offsets $o+k$ and addresses $a+k$. In our executable, `xxd` and GDB established equality of all 39 machine-code bytes and the following 64 zero-valued bytes at file offset `0x1000` and virtual address `0x401000` respectively.
+
+The declared code segment ends at `0x401027`, but its mapping ends at `0x402000`. Page-level permissions apply beyond the declared segment boundary. File padding, mapped bytes outside a declared segment and unmapped virtual address space are distinct notions. Only 64 of the 4057 bytes following the code within its mapped page were inspected; their equality does not establish the contents of the remaining bytes or their physical backing.
+
+### 7.4. Stack and other process resources
+
+The observed process also contained a writable, non-executable stack mapping from `0x7ffffffdd000` to `0x7ffffffff000` (136 KiB), kernel-provided `vvar` and `vdso` mappings, and a legacy `vsyscall` mapping. The `vvar` region provides kernel-maintained data, while the vDSO supplies user-space code for selected kernel-related services. No separate heap mapping was observed in this small program.
+
+In x86-64, ordinary stack pushes decrease RSP. Stack growth toward lower numerical addresses is distinct from the graphical orientation of an address-space diagram. The initial stack contains startup information even when the program does not explicitly use stack instructions.
+
+A separate run reported a soft stack resource limit of 8 MiB. A resource limit is not the size of an existing mapping, the amount of stack currently used, or the amount of resident physical memory. Linux may expand a stack mapping in response to a suitable memory access, subject to resource limits and other mapping constraints. Merely decreasing RSP does not itself establish a new mapping.
+
+The evidence and detailed linker and mapping observations are retained in [Supplementary — ELF Loading](../results/supplementary-elf-loading.md).
+
+## 8. System Interaction, Exceptions and Termination
+
+### 8.1. System calls
+
+A system call is a mechanism through which a program requests an operating-system service. The x86-64 `syscall` instruction implements an architectural transfer of control to a configured privileged entry point. Linux establishes the conventions through which the requested service and its arguments are identified.
+
+Our program ends with:
+
+```asm
+movq $60, %rax
+movq $0, %rdi
+syscall
+```
+
+Under the Linux x86-64 system-call ABI, RAX identifies the requested service and RDI holds its first argument. Number 60 identifies `exit`, which terminates the calling thread; in our single-threaded program this terminates the process. The argument zero specifies successful exit status. These numbers are Linux conventions, not instruction encodings or requirements of the ISA.
+
+The first two instructions prepare register contents. The third initiates system interaction. This distinction is relative to the investigated execution environment: incidental operating-system services supporting computation do not make every computational instruction an explicit system interaction.
+
+### 8.2. Execution beyond intended program contents
+
+The processor does not recognize the end of an ELF section or the end of the programmer's intended instruction sequence as an implicit termination condition. If execution reaches accessible executable bytes beyond that sequence, the processor interprets them according to the ISA.
+
+The observed padding at `0x401027` began with `00 00`, which encodes `addb %al, (%rax)`. In the supplementary experiment, GDB explicitly set RIP to `0x401027` and RAX to `0x3c`. This instruction attempted to access virtual address `0x3c`, which was not mapped.
+
+The experiment simulated execution of padding without modifying the executable. It did not establish the exact layout of an executable rebuilt without its terminating system call.
+
+### 8.3. Processor exceptions and operating-system signals
+
+A processor exception is an architectural event associated with instruction execution. A page fault arises when a memory access cannot proceed under the current translation or protection state. Linux may resolve a page fault and retry the instruction, as in demand paging, or generate a signal when the access is invalid.
+
+The experiment produced the following observations:
+
+| Quantity | Observed value |
+|---|---|
+| Faulting instruction address (RIP) | `0x401027` |
+| Attempted data address (`si_addr`) | `0x3c` |
+| Signal number (`si_signo`) | 11 (`SIGSEGV`) |
+| Signal code (`si_code`) | 1 (`SEGV_MAPERR`) |
+
+The saved user-space RIP remained at the faulting instruction. This is consistent with the restartable nature of a page-fault exception; it does not mean that the processor executed no kernel instructions. GDB displayed the stopped user-space context, not the kernel's instruction pointer.
+
+The processor exception and the operating-system signal are distinct mechanisms. The page-fault handling sequence is an architectural explanation of our observations, not a directly recorded kernel trace. Linux also defines `SEGV_ACCERR` for invalid permissions on a mapped object; that case has not yet been tested.
+
+The signal information structure contains common fields and a union of signal-specific fields. GDB displays alternative interpretations of that shared storage; repeated values in unrelated union members do not establish independent facts about the signal.
+
+### 8.4. Normal and abnormal process termination
+
+The original instruction sequence terminated normally through the requested exit system call. The debugger-modified execution stopped upon SIGSEGV; resuming it with `continue` delivered the signal under the observed debugger configuration and resulted in abnormal termination.
+
+![Normal and abnormal process termination](../images/normal-and-abnormal-process-termination.svg)
+
+The same executable therefore supported two observed execution paths, distinguished by their execution states and resulting operations. Linux manages process termination in both cases. The processor itself does not implement the Linux notion of a process lifecycle.
+
+A conventional hosted C program may return from `main` because runtime startup machinery calls it and arranges termination after its return. Our standalone assembly entry point `_start` is not an ordinary function called by that machinery.
+
+The original observations are retained in [Supplementary — Exceptions and Signals](../results/supplementary-exceptions-and-signals.md).
+
+## 9. Architectural Responsibilities and Experimental Scope
+
+The experiments illustrate the importance of distinguishing the responsibilities of technological components.
+
+| Component | Principal responsibility in the investigated sequence |
+|---|---|
+| ISA | Specifies instruction encodings, architectural resources and execution semantics. |
+| Assembler | Translates symbolic instructions into machine encodings. |
+| Linker | Organizes executable contents and establishes intended virtual addresses. |
+| ELF metadata | Describes the executable and its loading requirements. |
+| Operating system | Establishes execution environments, mappings, resource policies and process lifecycle mechanisms. |
+| Processor | Realizes instruction execution, address translation and architectural protection mechanisms. |
+| Debugger | Inspects and, when requested, modifies the execution state of an inferior. |
+
+The observed register transformations, sequential instruction execution, ELF loading correspondence and abnormal termination provide empirical support for the conceptual account in this chapter. The observations concern the reference environment and do not replace architectural specifications.
+
+Experimental investigation of explicit nonsequential control transfer (E2) and status flag transformations (E3) remains pending. Detailed address translation, physical backing, privilege transitions, linking, stack organization and runtime mechanisms will be investigated in their respective roadmap areas.
+
 ## References
 
 - Intel, [Intel 64 and IA-32 Architectures Software Developer's Manuals](https://www.intel.com/content/www/us/en/developer/articles/technical/intel-sdm.html).
 - AMD, AMD64 Architecture Programmer's Manual.
 - Linux, `lscpu(1)` manual page.
 - [Reference Processor Evidence](../results/lscpu.md).
+
+- [E1 — Register Writes](../results/e1-register-writes.md).
+- [E2 — Sequential Instruction Execution](../results/e2-sequential-instruction-execution.md).
+- [Supplementary — ELF Loading](../results/supplementary-elf-loading.md).
+- [Supplementary — Exceptions and Signals](../results/supplementary-exceptions-and-signals.md).
+- [ELF Generic ABI — Program Header](https://gabi.xinuos.com/elf/07-pheader.html).
+- Linux manual pages: `elf(5)`, `proc_pid_maps(5)`, `getrlimit(2)`, `syscall(2)`, `sigaction(2)`, `vdso(7)`.
+- [GNU GDB documentation](https://sourceware.org/gdb/current/onlinedocs/gdb.html).

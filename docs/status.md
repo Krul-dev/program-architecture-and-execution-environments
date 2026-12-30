@@ -20,11 +20,11 @@ This document records the current stage to support continuity across working ses
 
 ## Current activity
 
-**Milestone 0.1 — Processor architecture.** Establish the relationships between processor registers, instruction pointer, processor state, ISA and instruction execution. Begin with conceptual discussion and agree on a minimal manual experiment before running it. Investigation 0.1.2 — Processor Registers is in progress; see the [milestone README](../investigations/area-00-hardware-foundations/0.1-processor-architecture/README.md) for its pending subjects.
+**Milestone 0.1 — Processor architecture.** Establish the relationships between processor registers, instruction pointer, processor state, ISA and instruction execution. Experiment E1 and the sequential part of E2 are completed; nonsequential execution (E2) and processor flags (E3) are pending. Conceptual questions concerning the current assembly program will be discussed before the next experiment. See the [milestone README](../investigations/area-00-hardware-foundations/0.1-processor-architecture/README.md) for the detailed progress.
 
 ## Pending decisions
 
 - Determine the relevant tool versions of the experimental host before drawing implementation-specific conclusions. Its processor is recorded in the [reference processor information](../investigations/area-00-hardware-foundations/0.1-processor-architecture/results/lscpu.md).
 - Select exact Lua, CPython and JDK/HotSpot versions when relevant.
 
-The reference processor information is the only experimental evidence recorded so far. No milestone has been completed.
+Experimental evidence is recorded for Milestone 0.1 only. No milestone has been completed.

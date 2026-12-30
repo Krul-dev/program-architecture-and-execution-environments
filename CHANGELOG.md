@@ -21,3 +21,6 @@ This document records significant changes to the Program Architecture and Execut
 - Observed processor topology of the experimental host, with a diagram relating physical cores to logical CPUs.
 - Consolidated conceptual reference for processor architecture, with supporting diagrams.
 - Convention for maintaining a consolidated conceptual reference document for each milestone.
+- Experiments on register writes and sequential instruction execution, with their assembly source code.
+- Supplementary investigations of ELF loading, process memory mappings, exceptions, signals and process termination.
+- Extension of the processor architecture reference to instruction encoding, execution environments and process termination, with supporting diagrams.
