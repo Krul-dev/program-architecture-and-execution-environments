@@ -24,6 +24,10 @@ This document records significant changes to the Program Architecture and Execut
 - Experiments on register writes and sequential instruction execution, with their assembly source code.
 - Supplementary investigations of ELF loading, process memory mappings, exceptions, signals and process termination.
 - Extension of the processor architecture reference to instruction encoding, execution environments and process termination, with supporting diagrams.
+- Preliminary conceptual resources for the Virtual Memory Model,
+  Native Program Architecture and System Interaction, preserving
+  knowledge accumulated during the processor architecture
+  investigation for subsequent systematic development.
 
 ### Changed
 
@@ -42,3 +46,10 @@ This document records significant changes to the Program Architecture and Execut
 - Updated repository navigation, AI context initialization,
   experimental reproduction guidance and licensing references to
   follow the new organization.
+- Redistributed the existing conceptual material in Processor
+  Architecture according to the established chapter boundaries,
+  retaining the original mathematical expressions, technical
+  qualifications, illustrative examples and experimental evidence.
+- Distinguished reference-machine observations from general
+  architectural explanations and established cross-references
+  among the four conceptual chapters.

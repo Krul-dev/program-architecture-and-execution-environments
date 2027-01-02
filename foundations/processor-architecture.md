@@ -113,9 +113,34 @@ The operating system is responsible for scheduling software execution across ava
 
 The distinction between P-cores and E-cores does not imply a fixed assignment of particular applications to particular core types.
 
-## 4. Reference Processor
+## 4. Architectural Capabilities and the Reference Processor
 
-### 4.1. Processor identification
+### 4.1. Architectural capabilities
+
+Processors implementing the x86-64 architecture may support different architectural extensions and capabilities.
+
+Linux exposes information about recognized processor capabilities through utilities such as `lscpu`.
+
+Examples include:
+
+| Capability | Description |
+|---|---|
+| `lm` | Support for long mode. |
+| `fpu` | Floating-point processing support. |
+| `sse`, `sse2` | Streaming SIMD Extensions. |
+| `avx`, `avx2` | Advanced Vector Extensions. |
+| `fma` | Fused multiply-add instructions. |
+| `syscall` | System-call instruction support. |
+| `nx` | Non-executable memory protection support. |
+| `vmx` | Intel hardware virtualization support. |
+
+The reported capabilities reflect information recognized and exposed by the operating system.
+
+The x86 `CPUID` instruction provides a machine-level mechanism for obtaining processor identification and capability information.
+
+Its detailed operation will be investigated after establishing the necessary register and instruction concepts.
+
+### 4.2. Reference processor identification
 
 The reference processor used in this investigation is the Intel Core i5-12450H, belonging to the Alder Lake processor generation.
 
@@ -131,13 +156,13 @@ The following characteristics were identified through the processor specificatio
 | Performance cores | 4 |
 | Efficiency cores | 4 |
 | Logical CPUs | 12 |
-| Physical address width | 39 bits |
-| Virtual address width | 48 bits |
 | Byte order | Little-endian |
 
-The original experimental evidence and its interpretation are retained in [Reference Processor Evidence](../experiments/processor-architecture/results/lscpu.md).
+The generation and microarchitecture names above are manuscript identifications, separate from the Linux observations. The original experimental evidence and its interpretation are retained in [Reference Processor Evidence](../experiments/processor-architecture/results/lscpu.md).
 
-### 4.2. Observed processor topology
+For the distinction between register, pointer and address widths and the values reported for this processor, see [Virtual Memory Model](virtual-memory-model.md#1-architectural-widths).
+
+### 4.3. Observed processor topology
 
 The performance cores expose two hardware execution contexts per core, whereas the efficiency cores expose one.
 
@@ -165,50 +190,6 @@ The correspondence between physical core identifiers and logical CPU identifiers
 The diagram represents the logical organization reported by Linux, together with the interpretation of the processor core types. It does not represent the physical placement of the cores on the semiconductor die.
 
 The reported core and logical CPU identifiers are specific to the investigated execution environment.
-
-### 4.3. Architectural widths
-
-The designation x86-64 does not imply that every architectural resource has a width of 64 bits.
-
-In particular, distinctions must be made between:
-
-- General-purpose register width.
-- Pointer representation width under a particular ABI.
-- Supported virtual address width.
-- Supported physical address width.
-
-The reference processor supports 39-bit physical addresses and 48-bit virtual addresses.
-
-![Architectural widths](images/architectural-widths.svg)
-
-These widths determine architectural addressing capacities rather than the amount of physical memory installed in the computer.
-
-The detailed interpretation of physical and virtual addresses belongs to the subsequent investigations of memory architecture and address translation.
-
-### 4.4. Architectural capabilities
-
-Processors implementing the x86-64 architecture may support different architectural extensions and capabilities.
-
-Linux exposes information about recognized processor capabilities through utilities such as `lscpu`.
-
-Examples include:
-
-| Capability | Description |
-|---|---|
-| `lm` | Support for long mode. |
-| `fpu` | Floating-point processing support. |
-| `sse`, `sse2` | Streaming SIMD Extensions. |
-| `avx`, `avx2` | Advanced Vector Extensions. |
-| `fma` | Fused multiply-add instructions. |
-| `syscall` | System-call instruction support. |
-| `nx` | Non-executable memory protection support. |
-| `vmx` | Intel hardware virtualization support. |
-
-The reported capabilities reflect information recognized and exposed by the operating system.
-
-The x86 `CPUID` instruction provides a machine-level mechanism for obtaining processor identification and capability information.
-
-Its detailed operation will be investigated after establishing the necessary register and instruction concepts.
 
 ## 5. Processor Registers
 
@@ -250,15 +231,17 @@ Each hardware execution context maintains its own architectural register state.
 
 Consequently, an architectural register name implicitly refers to a register belonging to a particular execution context.
 
+Independent architectural register states must be distinguished from the physical execution resources shared by hardware threads.
+
+The preservation and restoration of register state during operating-system context switching will be investigated separately.
+
+**Reference-machine example.** See the [observed processor topology](../experiments/processor-architecture/results/lscpu.md).
+
 For example, logical CPUs 0 and 1 of the reference processor belong to the same physical core but maintain distinct architectural register states.
 
 ![Registers and hardware execution contexts](images/registers-and-hardware-execution-contexts.svg)
 
 An instruction modifying RAX on logical CPU 0 does not thereby modify RAX on logical CPU 1.
-
-Independent architectural register states must be distinguished from the physical execution resources shared by hardware threads.
-
-The preservation and restoration of register state during operating-system context switching will be investigated separately.
 
 ### 5.4. General-purpose registers in x86-64
 
@@ -338,6 +321,8 @@ These designations reflect the historical evolution of x86 and permit operations
 ### 5.7. Effects of partial register writes
 
 In 64-bit mode, ordinary writes to 8-bit and 16-bit general-purpose register destinations preserve the remaining bits. Writes to 32-bit general-purpose register destinations establish a 32-bit result and clear the upper 32 bits of the corresponding 64-bit register.
+
+#### Reference experiment E1
 
 The following sequence was executed in the reference environment:
 
@@ -419,18 +404,21 @@ The table represents only selected components of architectural state. Other effe
 
 The example is conceptual and does not constitute experimental evidence of execution.
 
-
 ### 6.2. Assembly notation and machine encoding
 
 Assembly notation is a symbolic representation of machine instructions. An assembler translates that notation into machine encodings, subject to the target ISA and assembler conventions.
 
-For example, the instruction `movw $0x3344, %ax` was encoded in our executable as `66 b8 44 33`. Its architectural effect is to establish AX = `0x3344` while preserving the remaining bits of RAX.
-
 The encoding, symbolic notation and architectural effect are distinct. A processor interprets the encoding; it does not interpret the assembly source text.
+
+**Reference executable.** For example, the instruction `movw $0x3344, %ax` was encoded in our executable as `66 b8 44 33`. Its architectural effect is to establish AX = `0x3344` while preserving the remaining bits of RAX.
 
 ### 6.3. Instruction lengths and sequential execution
 
-Unlike architectures with fixed-width instruction encodings, x86-64 supports variable-length instructions. The following encodings and addresses were observed in the reference executable:
+Unlike architectures with fixed-width instruction encodings, x86-64 supports variable-length instructions.
+
+#### Reference experiment E2
+
+The following encodings and addresses were observed in the reference executable:
 
 | Virtual address | Assembly instruction | Encoding (hexadecimal) | Length (bytes) |
 |---|---|---|---:|
@@ -449,9 +437,11 @@ The first seven instructions were observed to advance RIP by their respective le
 
 These particular encodings are observed assembler choices, not a claim that every equivalent assembly instruction has a unique encoding. Nonsequential execution through an explicit jump remains to be investigated experimentally in E2.
 
+The experimental evidence for sequential execution is retained in [E2 — Sequential Instruction Execution](../experiments/processor-architecture/results/e2-sequential-instruction-execution.md).
+
 ### 6.4. Byte order in instruction operands
 
-The immediate operand of the first instruction occupies eight bytes, in increasing address order:
+The immediate operand of the first instruction in the E2 table occupies eight bytes, in increasing address order:
 
 ```text
 f0 de bc 9a 78 56 34 12
@@ -465,142 +455,17 @@ Endianness concerns the representation of multibyte values, not reversal of an e
 
 An instruction may access resources that are not explicitly named in its assembly operands. For example, `addq %rbx, %rax` explicitly reads RBX and reads and writes RAX; it also modifies arithmetic status flags and ordinarily advances RIP. A description restricted to the explicit operands is not a complete description of architectural state transformation.
 
-The experimental evidence for sequential execution is retained in [E2 — Sequential Instruction Execution](../experiments/processor-architecture/results/e2-sequential-instruction-execution.md).
-
-## 7. Native Programs and Their Execution Environments
-
-This section introduces concepts encountered during the processor experiments. Their systematic investigation belongs to Area I of the roadmap.
-
-### 7.1. Program representations and processes
-
-An assembly source file, a relocatable object file and an executable file are different program representations. A process is an operating-system-managed execution entity, with an execution state and access to resources. Multiple processes may execute the same executable without sharing their entire execution state.
-
-In the reference experiment, GNU `as` assembled `src/register-writes.s` into `build/register-writes.o`; GNU `ld` constructed `build/register-writes`. Linux established the process execution environment. The GNU Debugger (GDB) allowed inspection and modification of the stopped process's architectural state.
-
-GDB's `starti` starts a new execution and stops at its first machine instruction. For our standalone executable this was `_start`; dynamically linked executables may initially execute loader instructions instead. The debugger's inferior is its managed execution entity, distinct from the persistent executable and from the debugger process itself.
-
-### 7.2. Executable file layout and virtual addresses
-
-ELF (Executable and Linkable Format) describes executable contents and loading requirements. The linker assigns virtual addresses according to its configuration. Linux establishes mappings from the executable's loadable program headers. ELF sections organize contents for linking and related purposes; segments describe loading and other runtime requirements. They are not necessarily in one-to-one correspondence.
-
-Our executable was an ELF64 ET_EXEC file with entry point `0x401000`. The default GNU linker script used `0x400000` as the text-segment base and placed executable code after header placement and alignment. These addresses are linker choices, not x86-64 architectural requirements.
-
-The observed loadable program headers were:
-
-| File offset | Virtual address | File size | Memory size | Flags |
-|---|---|---:|---:|---|
-| `0x0000` | `0x400000` | 400 | 400 | R |
-| `0x1000` | `0x401000` | 39 | 39 | R E |
-| `0x2000` | `0x402000` | 48 | 48 | R |
-
-File offsets identify positions in a file; virtual addresses identify positions in a process address space. The physical-address field in these ELF headers does not identify the actual physical RAM locations of the loaded program.
-
-The first segment contains the ELF and program headers, the second contains `.text`, and the third contains `.note.gnu.property`. The latter is also described by NOTE and GNU_PROPERTY program headers. These descriptions do not imply additional copies of the bytes. GNU_STACK communicates stack permission requirements rather than specifying a loadable stack region; the source `.note.GNU-stack` marker is distinct from `.note.gnu.property`.
-
-### 7.3. File-backed mappings and page granularity
-
-Linux ordinarily establishes file-backed mappings rather than explicitly copying every segment into private physical storage at program startup. Physical backing may be established on demand. The processor performs address translation using operating-system-managed translation structures.
-
-For the observed executable, each of the three loadable segments corresponds to a 4096-byte mapping:
-
-| Virtual interval (end exclusive) | File offset | Permissions |
-|---|---|---|
-| `0x400000–0x401000` | `0x0000` | `r--p` |
-| `0x401000–0x402000` | `0x1000` | `r-xp` |
-| `0x402000–0x403000` | `0x2000` | `r--p` |
-
-Here `r`, `w` and `x` designate read, write and execute permissions; `p` designates a private mapping, not necessarily exclusive physical backing.
-
-![ELF loadable segments and mappings](../experiments/processor-architecture/images/elf-loadable-segments-and-mappings.svg)
-
-If a file-backed region begins at file offset $o$ and virtual address $a$, corresponding bytes within that region have offsets $o+k$ and addresses $a+k$. In our executable, `xxd` and GDB established equality of all 39 machine-code bytes and the following 64 zero-valued bytes at file offset `0x1000` and virtual address `0x401000` respectively.
-
-The declared code segment ends at `0x401027`, but its mapping ends at `0x402000`. Page-level permissions apply beyond the declared segment boundary. File padding, mapped bytes outside a declared segment and unmapped virtual address space are distinct notions. Only 64 of the 4057 bytes following the code within its mapped page were inspected; their equality does not establish the contents of the remaining bytes or their physical backing.
-
-### 7.4. Stack and other process resources
-
-The observed process also contained a writable, non-executable stack mapping from `0x7ffffffdd000` to `0x7ffffffff000` (136 KiB), kernel-provided `vvar` and `vdso` mappings, and a legacy `vsyscall` mapping. The `vvar` region provides kernel-maintained data, while the vDSO supplies user-space code for selected kernel-related services. No separate heap mapping was observed in this small program.
-
-In x86-64, ordinary stack pushes decrease RSP. Stack growth toward lower numerical addresses is distinct from the graphical orientation of an address-space diagram. The initial stack contains startup information even when the program does not explicitly use stack instructions.
-
-A separate run reported a soft stack resource limit of 8 MiB. A resource limit is not the size of an existing mapping, the amount of stack currently used, or the amount of resident physical memory. Linux may expand a stack mapping in response to a suitable memory access, subject to resource limits and other mapping constraints. Merely decreasing RSP does not itself establish a new mapping.
-
-The evidence and detailed linker and mapping observations are retained in [Supplementary — ELF Loading](../experiments/processor-architecture/results/supplementary-elf-loading.md).
-
-## 8. System Interaction, Exceptions and Termination
-
-### 8.1. System calls
-
-A system call is a mechanism through which a program requests an operating-system service. The x86-64 `syscall` instruction implements an architectural transfer of control to a configured privileged entry point. Linux establishes the conventions through which the requested service and its arguments are identified.
-
-Our program ends with:
-
-```asm
-movq $60, %rax
-movq $0, %rdi
-syscall
-```
-
-Under the Linux x86-64 system-call ABI, RAX identifies the requested service and RDI holds its first argument. Number 60 identifies `exit`, which terminates the calling thread; in our single-threaded program this terminates the process. The argument zero specifies successful exit status. These numbers are Linux conventions, not instruction encodings or requirements of the ISA.
-
-The first two instructions prepare register contents. The third initiates system interaction. This distinction is relative to the investigated execution environment: incidental operating-system services supporting computation do not make every computational instruction an explicit system interaction.
-
-### 8.2. Execution beyond intended program contents
+### 6.6. Execution beyond the intended instruction sequence
 
 The processor does not recognize the end of an ELF section or the end of the programmer's intended instruction sequence as an implicit termination condition. If execution reaches accessible executable bytes beyond that sequence, the processor interprets them according to the ISA.
 
-The observed padding at `0x401027` began with `00 00`, which encodes `addb %al, (%rax)`. In the supplementary experiment, GDB explicitly set RIP to `0x401027` and RAX to `0x3c`. This instruction attempted to access virtual address `0x3c`, which was not mapped.
+See [Virtual Memory Model](virtual-memory-model.md#3-file-backed-mappings-and-page-granularity) for the mapped bytes beyond the code segment and [System Interaction](system-interaction.md#execution-beyond-intended-program-contents) for the supplementary experiment involving those bytes.
 
-The experiment simulated execution of padding without modifying the executable. It did not establish the exact layout of an executable rebuilt without its terminating system call.
+## 7. Experimental Scope
 
-### 8.3. Processor exceptions and operating-system signals
+Experimental investigation of explicit nonsequential control transfer (E2) and status flag transformations (E3) remains pending.
 
-A processor exception is an architectural event associated with instruction execution. A page fault arises when a memory access cannot proceed under the current translation or protection state. Linux may resolve a page fault and retry the instruction, as in demand paging, or generate a signal when the access is invalid.
-
-The experiment produced the following observations:
-
-| Quantity | Observed value |
-|---|---|
-| Faulting instruction address (RIP) | `0x401027` |
-| Attempted data address (`si_addr`) | `0x3c` |
-| Signal number (`si_signo`) | 11 (`SIGSEGV`) |
-| Signal code (`si_code`) | 1 (`SEGV_MAPERR`) |
-
-The saved user-space RIP remained at the faulting instruction. This is consistent with the restartable nature of a page-fault exception; it does not mean that the processor executed no kernel instructions. GDB displayed the stopped user-space context, not the kernel's instruction pointer.
-
-The processor exception and the operating-system signal are distinct mechanisms. The page-fault handling sequence is an architectural explanation of our observations, not a directly recorded kernel trace. Linux also defines `SEGV_ACCERR` for invalid permissions on a mapped object; that case has not yet been tested.
-
-The signal information structure contains common fields and a union of signal-specific fields. GDB displays alternative interpretations of that shared storage; repeated values in unrelated union members do not establish independent facts about the signal.
-
-### 8.4. Normal and abnormal process termination
-
-The original instruction sequence terminated normally through the requested exit system call. The debugger-modified execution stopped upon SIGSEGV; resuming it with `continue` delivered the signal under the observed debugger configuration and resulted in abnormal termination.
-
-![Normal and abnormal process termination](../experiments/processor-architecture/images/normal-and-abnormal-process-termination.svg)
-
-The same executable therefore supported two observed execution paths, distinguished by their execution states and resulting operations. Linux manages process termination in both cases. The processor itself does not implement the Linux notion of a process lifecycle.
-
-A conventional hosted C program may return from `main` because runtime startup machinery calls it and arranges termination after its return. Our standalone assembly entry point `_start` is not an ordinary function called by that machinery.
-
-The original observations are retained in [Supplementary — Exceptions and Signals](../experiments/processor-architecture/results/supplementary-exceptions-and-signals.md).
-
-## 9. Architectural Responsibilities and Experimental Scope
-
-The experiments illustrate the importance of distinguishing the responsibilities of technological components.
-
-| Component | Principal responsibility in the investigated sequence |
-|---|---|
-| ISA | Specifies instruction encodings, architectural resources and execution semantics. |
-| Assembler | Translates symbolic instructions into machine encodings. |
-| Linker | Organizes executable contents and establishes intended virtual addresses. |
-| ELF metadata | Describes the executable and its loading requirements. |
-| Operating system | Establishes execution environments, mappings, resource policies and process lifecycle mechanisms. |
-| Processor | Realizes instruction execution, address translation and architectural protection mechanisms. |
-| Debugger | Inspects and, when requested, modifies the execution state of an inferior. |
-
-The observed register transformations, sequential instruction execution, ELF loading correspondence and abnormal termination provide empirical support for the conceptual account in this chapter. The observations concern the reference environment and do not replace architectural specifications.
-
-Experimental investigation of explicit nonsequential control transfer (E2) and status flag transformations (E3) remains pending. Detailed address translation, physical backing, privilege transitions, linking, stack organization and runtime mechanisms will be investigated in their respective roadmap areas.
+For the division of responsibilities among the ISA, processor and software components, see [Native Program Architecture](native-program-architecture.md#5-architectural-responsibilities-and-experimental-scope).
 
 ## References
 
@@ -608,11 +473,6 @@ Experimental investigation of explicit nonsequential control transfer (E2) and s
 - AMD, AMD64 Architecture Programmer's Manual.
 - Linux, `lscpu(1)` manual page.
 - [Reference Processor Evidence](../experiments/processor-architecture/results/lscpu.md).
-
 - [E1 — Register Writes](../experiments/processor-architecture/results/e1-register-writes.md).
 - [E2 — Sequential Instruction Execution](../experiments/processor-architecture/results/e2-sequential-instruction-execution.md).
-- [Supplementary — ELF Loading](../experiments/processor-architecture/results/supplementary-elf-loading.md).
 - [Supplementary — Exceptions and Signals](../experiments/processor-architecture/results/supplementary-exceptions-and-signals.md).
-- [ELF Generic ABI — Program Header](https://gabi.xinuos.com/elf/07-pheader.html).
-- Linux manual pages: `elf(5)`, `proc_pid_maps(5)`, `getrlimit(2)`, `syscall(2)`, `sigaction(2)`, `vdso(7)`.
-- [GNU GDB documentation](https://sourceware.org/gdb/current/onlinedocs/gdb.html).
