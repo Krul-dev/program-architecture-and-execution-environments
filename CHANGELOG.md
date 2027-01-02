@@ -28,6 +28,9 @@ This document records significant changes to the Program Architecture and Execut
   Native Program Architecture and System Interaction, preserving
   knowledge accumulated during the processor architecture
   investigation for subsequent systematic development.
+- Expanded collection of conceptual SVG illustrations supporting
+  Processor Architecture, comprising 42 new illustrations and
+  four revised illustrations.
 
 ### Changed
 
@@ -53,3 +56,12 @@ This document records significant changes to the Program Architecture and Execut
 - Distinguished reference-machine observations from general
   architectural explanations and established cross-references
   among the four conceptual chapters.
+- Consolidated the Processor Architecture chapter around
+  architectural specifications, hardware execution contexts,
+  physical processor organization, architectural registers,
+  machine instruction representations and instruction execution.
+- Distinguished conceptual examples and architectural predictions
+  from experimentally established observations, preserving
+  references to the corresponding experimental evidence.
+- Replaced two superseded processor architecture illustrations
+  while retaining graphical resources required by other chapters.

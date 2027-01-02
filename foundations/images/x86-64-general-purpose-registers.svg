@@ -1,63 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="830" viewBox="0 0 720 415" role="img"><title>x86-64 general-purpose registers</title><desc>Architectural register resources in 64-bit mode</desc>
-<defs><marker id="arrow" viewBox="0 0 8 8" refX="7.5" refY="4" markerWidth="8" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L7.5 4 L0 8" stroke="#53606B" stroke-width="1.5" fill="none"/></marker></defs>
-<rect x="0" y="0" width="720" height="415" fill="#FFFFFF"/>
-<rect x="0" y="0" width="720" height="12" fill="#082653"/>
-<rect x="0" y="12" width="720" height="6" fill="#00B9C9"/>
-<text x="25" y="51" fill="#082653" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="700" text-anchor="start">x86-64 general-purpose registers</text>
-<text x="25" y="74" fill="#53606B" font-family="Arial, Liberation Sans, sans-serif" font-size="13" font-weight="400" text-anchor="start">Architectural register resources in 64-bit mode</text>
-<rect x="25" y="99" width="670" height="284" fill="#F0F5FA" stroke="#A8B3BF"/>
-<text x="195" y="123" fill="#082653" font-family="Arial, Liberation Sans, sans-serif" font-size="14" font-weight="700" text-anchor="middle">Legacy register family</text>
-<rect x="42" y="139" width="150" height="44" fill="#FFFFFF" stroke="#A8B3BF"/>
-<text x="117.0" y="158.0" fill="#082653" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" text-anchor="middle">RAX</text>
-<text x="117.0" y="176.0" fill="#53606B" font-family="Arial, Liberation Sans, sans-serif" font-size="11" font-weight="400" text-anchor="middle">64 bits</text>
-<rect x="198" y="139" width="150" height="44" fill="#FFFFFF" stroke="#A8B3BF"/>
-<text x="273.0" y="158.0" fill="#082653" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" text-anchor="middle">RBX</text>
-<text x="273.0" y="176.0" fill="#53606B" font-family="Arial, Liberation Sans, sans-serif" font-size="11" font-weight="400" text-anchor="middle">64 bits</text>
-<rect x="42" y="193" width="150" height="44" fill="#FFFFFF" stroke="#A8B3BF"/>
-<text x="117.0" y="212.0" fill="#082653" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" text-anchor="middle">RCX</text>
-<text x="117.0" y="230.0" fill="#53606B" font-family="Arial, Liberation Sans, sans-serif" font-size="11" font-weight="400" text-anchor="middle">64 bits</text>
-<rect x="198" y="193" width="150" height="44" fill="#FFFFFF" stroke="#A8B3BF"/>
-<text x="273.0" y="212.0" fill="#082653" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" text-anchor="middle">RDX</text>
-<text x="273.0" y="230.0" fill="#53606B" font-family="Arial, Liberation Sans, sans-serif" font-size="11" font-weight="400" text-anchor="middle">64 bits</text>
-<rect x="42" y="247" width="150" height="44" fill="#FFFFFF" stroke="#A8B3BF"/>
-<text x="117.0" y="266.0" fill="#082653" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" text-anchor="middle">RSI</text>
-<text x="117.0" y="284.0" fill="#53606B" font-family="Arial, Liberation Sans, sans-serif" font-size="11" font-weight="400" text-anchor="middle">64 bits</text>
-<rect x="198" y="247" width="150" height="44" fill="#FFFFFF" stroke="#A8B3BF"/>
-<text x="273.0" y="266.0" fill="#082653" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" text-anchor="middle">RDI</text>
-<text x="273.0" y="284.0" fill="#53606B" font-family="Arial, Liberation Sans, sans-serif" font-size="11" font-weight="400" text-anchor="middle">64 bits</text>
-<rect x="42" y="301" width="150" height="44" fill="#FFFFFF" stroke="#A8B3BF"/>
-<text x="117.0" y="320.0" fill="#082653" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" text-anchor="middle">RBP</text>
-<text x="117.0" y="338.0" fill="#53606B" font-family="Arial, Liberation Sans, sans-serif" font-size="11" font-weight="400" text-anchor="middle">64 bits</text>
-<rect x="198" y="301" width="150" height="44" fill="#FFFFFF" stroke="#A8B3BF"/>
-<text x="273.0" y="320.0" fill="#082653" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" text-anchor="middle">RSP</text>
-<text x="273.0" y="338.0" fill="#53606B" font-family="Arial, Liberation Sans, sans-serif" font-size="11" font-weight="400" text-anchor="middle">64 bits</text>
-<text x="524" y="123" fill="#082653" font-family="Arial, Liberation Sans, sans-serif" font-size="14" font-weight="700" text-anchor="middle">Additional x86-64 registers</text>
-<rect x="371" y="139" width="150" height="44" fill="#FFFFFF" stroke="#A8B3BF"/>
-<text x="446.0" y="158.0" fill="#082653" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" text-anchor="middle">R8</text>
-<text x="446.0" y="176.0" fill="#53606B" font-family="Arial, Liberation Sans, sans-serif" font-size="11" font-weight="400" text-anchor="middle">64 bits</text>
-<rect x="527" y="139" width="150" height="44" fill="#FFFFFF" stroke="#A8B3BF"/>
-<text x="602.0" y="158.0" fill="#082653" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" text-anchor="middle">R9</text>
-<text x="602.0" y="176.0" fill="#53606B" font-family="Arial, Liberation Sans, sans-serif" font-size="11" font-weight="400" text-anchor="middle">64 bits</text>
-<rect x="371" y="193" width="150" height="44" fill="#FFFFFF" stroke="#A8B3BF"/>
-<text x="446.0" y="212.0" fill="#082653" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" text-anchor="middle">R10</text>
-<text x="446.0" y="230.0" fill="#53606B" font-family="Arial, Liberation Sans, sans-serif" font-size="11" font-weight="400" text-anchor="middle">64 bits</text>
-<rect x="527" y="193" width="150" height="44" fill="#FFFFFF" stroke="#A8B3BF"/>
-<text x="602.0" y="212.0" fill="#082653" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" text-anchor="middle">R11</text>
-<text x="602.0" y="230.0" fill="#53606B" font-family="Arial, Liberation Sans, sans-serif" font-size="11" font-weight="400" text-anchor="middle">64 bits</text>
-<rect x="371" y="247" width="150" height="44" fill="#FFFFFF" stroke="#A8B3BF"/>
-<text x="446.0" y="266.0" fill="#082653" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" text-anchor="middle">R12</text>
-<text x="446.0" y="284.0" fill="#53606B" font-family="Arial, Liberation Sans, sans-serif" font-size="11" font-weight="400" text-anchor="middle">64 bits</text>
-<rect x="527" y="247" width="150" height="44" fill="#FFFFFF" stroke="#A8B3BF"/>
-<text x="602.0" y="266.0" fill="#082653" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" text-anchor="middle">R13</text>
-<text x="602.0" y="284.0" fill="#53606B" font-family="Arial, Liberation Sans, sans-serif" font-size="11" font-weight="400" text-anchor="middle">64 bits</text>
-<rect x="371" y="301" width="150" height="44" fill="#FFFFFF" stroke="#A8B3BF"/>
-<text x="446.0" y="320.0" fill="#082653" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" text-anchor="middle">R14</text>
-<text x="446.0" y="338.0" fill="#53606B" font-family="Arial, Liberation Sans, sans-serif" font-size="11" font-weight="400" text-anchor="middle">64 bits</text>
-<rect x="527" y="301" width="150" height="44" fill="#FFFFFF" stroke="#A8B3BF"/>
-<text x="602.0" y="320.0" fill="#082653" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" text-anchor="middle">R15</text>
-<text x="602.0" y="338.0" fill="#53606B" font-family="Arial, Liberation Sans, sans-serif" font-size="11" font-weight="400" text-anchor="middle">64 bits</text>
-<text x="360" y="370" fill="#082653" font-family="Arial, Liberation Sans, sans-serif" font-size="13" font-weight="700" text-anchor="middle">16 general-purpose architectural registers</text>
-<rect x="0" y="406" width="504" height="9" fill="#082653"/>
-<rect x="504" y="406" width="144" height="9" fill="#0750E5"/>
-<rect x="648" y="406" width="72" height="9" fill="#00B9C9"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="788" viewBox="0 0 720 394" role="img" aria-labelledby="title desc">
+<title id="title">x86-64 general-purpose registers</title>
+<desc id="desc">Conventional sixteen 64-bit GPRs in 64-bit mode</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L7 4 L0 8" fill="none" stroke="#53606B" stroke-width="1.4"/></marker><marker id="back" markerWidth="8" markerHeight="8" refX="1" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M8 0 L1 4 L8 8" fill="none" stroke="#53606B" stroke-width="1.4"/></marker></defs>
+<rect x="0" y="0" width="720" height="394" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="720" height="12" fill="#082653" stroke="none" stroke-width="1"/>
+<rect x="0" y="12" width="720" height="6" fill="#00B9C9" stroke="none" stroke-width="1"/>
+<text x="30" y="49" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="700" fill="#082653" text-anchor="start">x86-64 general-purpose registers</text>
+<text x="30" y="72" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#53606B" text-anchor="start">Conventional sixteen 64-bit GPRs in 64-bit mode</text>
+<rect x="0" y="382" width="504" height="12" fill="#082653" stroke="none" stroke-width="1"/>
+<rect x="504" y="382" width="144" height="12" fill="#0750E5" stroke="none" stroke-width="1"/>
+<rect x="648" y="382" width="72" height="12" fill="#00B9C9" stroke="none" stroke-width="1"/>
+<rect x="30" y="98" width="315" height="243" fill="#F0F5FA" stroke="#A8B3BF" stroke-width="1"/>
+<rect x="30" y="98" width="315" height="29" fill="#082653" stroke="none" stroke-width="1"/>
+<text x="42" y="117" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="start">Eight extended legacy registers</text>
+<rect x="43" y="140" width="141" height="36" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="113.5" y="162.0" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#082653" text-anchor="middle">RAX</text>
+<rect x="191" y="140" width="141" height="36" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="261.5" y="162.0" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#082653" text-anchor="middle">RBX</text>
+<rect x="43" y="187" width="141" height="36" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="113.5" y="209.0" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#082653" text-anchor="middle">RCX</text>
+<rect x="191" y="187" width="141" height="36" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="261.5" y="209.0" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#082653" text-anchor="middle">RDX</text>
+<rect x="43" y="234" width="141" height="36" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="113.5" y="256.0" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#082653" text-anchor="middle">RSI</text>
+<rect x="191" y="234" width="141" height="36" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="261.5" y="256.0" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#082653" text-anchor="middle">RDI</text>
+<rect x="43" y="281" width="141" height="36" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="113.5" y="303.0" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#082653" text-anchor="middle">RBP</text>
+<rect x="191" y="281" width="141" height="36" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="261.5" y="303.0" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#082653" text-anchor="middle">RSP</text>
+<rect x="375" y="98" width="315" height="243" fill="#F0F5FA" stroke="#A8B3BF" stroke-width="1"/>
+<rect x="375" y="98" width="315" height="29" fill="#082653" stroke="none" stroke-width="1"/>
+<text x="387" y="117" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="start">Eight additional registers</text>
+<rect x="388" y="140" width="141" height="36" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="458.5" y="162.0" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#082653" text-anchor="middle">R8</text>
+<rect x="536" y="140" width="141" height="36" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="606.5" y="162.0" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#082653" text-anchor="middle">R9</text>
+<rect x="388" y="187" width="141" height="36" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="458.5" y="209.0" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#082653" text-anchor="middle">R10</text>
+<rect x="536" y="187" width="141" height="36" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="606.5" y="209.0" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#082653" text-anchor="middle">R11</text>
+<rect x="388" y="234" width="141" height="36" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="458.5" y="256.0" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#082653" text-anchor="middle">R12</text>
+<rect x="536" y="234" width="141" height="36" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="606.5" y="256.0" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#082653" text-anchor="middle">R13</text>
+<rect x="388" y="281" width="141" height="36" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="458.5" y="303.0" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#082653" text-anchor="middle">R14</text>
+<rect x="536" y="281" width="141" height="36" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="606.5" y="303.0" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#082653" text-anchor="middle">R15</text>
+<text x="360" y="369" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#53606B" text-anchor="middle">Each designation identifies a 64-bit architectural register.</text>
 </svg>

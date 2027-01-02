@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="700" viewBox="0 0 720 350" role="img" aria-labelledby="title desc">
+<title id="title">Assembly and disassembly</title>
+<desc id="desc">Encoding and decoding do not imply recovery of the original source</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L7 4 L0 8" fill="none" stroke="#53606B" stroke-width="1.4"/></marker><marker id="back" markerWidth="8" markerHeight="8" refX="1" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M8 0 L1 4 L8 8" fill="none" stroke="#53606B" stroke-width="1.4"/></marker></defs>
+<rect x="0" y="0" width="720" height="350" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="720" height="12" fill="#082653" stroke="none" stroke-width="1"/>
+<rect x="0" y="12" width="720" height="6" fill="#00B9C9" stroke="none" stroke-width="1"/>
+<text x="30" y="49" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="700" fill="#082653" text-anchor="start">Assembly and disassembly</text>
+<text x="30" y="72" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#53606B" text-anchor="start">Encoding and decoding do not imply recovery of the original source</text>
+<rect x="0" y="338" width="504" height="12" fill="#082653" stroke="none" stroke-width="1"/>
+<rect x="504" y="338" width="144" height="12" fill="#0750E5" stroke="none" stroke-width="1"/>
+<rect x="648" y="338" width="72" height="12" fill="#00B9C9" stroke="none" stroke-width="1"/>
+<rect x="30" y="105" width="230" height="96" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<rect x="30" y="105" width="230" height="30" fill="#082653" stroke="none" stroke-width="1"/>
+<text x="145.0" y="125" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">Assembly source</text>
+<text x="145.0" y="163.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#53606B" text-anchor="middle">Instructions, labels,</text>
+<text x="145.0" y="181.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#53606B" text-anchor="middle">directives and comments</text>
+<rect x="460" y="105" width="230" height="96" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<rect x="460" y="105" width="230" height="30" fill="#082653" stroke="none" stroke-width="1"/>
+<text x="575.0" y="125" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">Machine code</text>
+<text x="575.0" y="172.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#53606B" text-anchor="middle">Encoded instruction bytes</text>
+<polyline points="260,153 460,153" stroke="#53606B" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+<text x="360" y="141" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#53606B" text-anchor="middle">Assembler</text>
+<rect x="30" y="252" width="230" height="56" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="145.0" y="274.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#082653" text-anchor="middle">Disassembled notation</text>
+<text x="145.0" y="293.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#53606B" text-anchor="middle">Decoded instructions</text>
+<polyline points="575,201 575,280 260,280" stroke="#53606B" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+<text x="418" y="268" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#53606B" text-anchor="middle">Disassembler</text>
+</svg>

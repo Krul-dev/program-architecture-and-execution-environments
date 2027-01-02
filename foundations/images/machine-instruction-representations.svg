@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="730" viewBox="0 0 720 365" role="img" aria-labelledby="title desc">
+<title id="title">Machine instruction representations</title>
+<desc id="desc">Different representations and perspectives on one architectural operation</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L7 4 L0 8" fill="none" stroke="#53606B" stroke-width="1.4"/></marker><marker id="back" markerWidth="8" markerHeight="8" refX="1" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M8 0 L1 4 L8 8" fill="none" stroke="#53606B" stroke-width="1.4"/></marker></defs>
+<rect x="0" y="0" width="720" height="365" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="720" height="12" fill="#082653" stroke="none" stroke-width="1"/>
+<rect x="0" y="12" width="720" height="6" fill="#00B9C9" stroke="none" stroke-width="1"/>
+<text x="30" y="49" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="700" fill="#082653" text-anchor="start">Machine instruction representations</text>
+<text x="30" y="72" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#53606B" text-anchor="start">Different representations and perspectives on one architectural operation</text>
+<rect x="0" y="353" width="504" height="12" fill="#082653" stroke="none" stroke-width="1"/>
+<rect x="504" y="353" width="144" height="12" fill="#0750E5" stroke="none" stroke-width="1"/>
+<rect x="648" y="353" width="72" height="12" fill="#00B9C9" stroke="none" stroke-width="1"/>
+<rect x="30" y="99" width="315" height="65" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="187.5" y="126.0" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#082653" text-anchor="middle">AT&amp;T assembly</text>
+<text x="187.5" y="145.0" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="400" fill="#53606B" text-anchor="middle">addq %rbx, %rax</text>
+<rect x="375" y="99" width="315" height="65" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="532.5" y="126.0" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#082653" text-anchor="middle">Intel assembly</text>
+<text x="532.5" y="145.0" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="400" fill="#53606B" text-anchor="middle">add rax, rbx</text>
+<polyline points="187.5,164 187.5,185 360,185 360,208" stroke="#53606B" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+<polyline points="532.5,164 532.5,185 360,185 360,208" stroke="#53606B" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+<rect x="185" y="208" width="350" height="50" fill="#F0F5FA" stroke="#A8B3BF" stroke-width="1"/>
+<text x="360.0" y="237.0" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#082653" text-anchor="middle">48 01 D8  (encoded bytes)</text>
+<polyline points="360,258 360,281" stroke="#53606B" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+<rect x="135" y="281" width="450" height="44" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="360.0" y="307.0" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#082653" text-anchor="middle">RAX ← (RAX + RBX) mod 2⁶⁴</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="786" viewBox="0 0 720 393" role="img" aria-labelledby="title desc">
+<title id="title">Iteration through control transfer</title>
+<desc id="desc">Predicted architectural values for three loop iterations</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L7 4 L0 8" fill="none" stroke="#53606B" stroke-width="1.4"/></marker><marker id="back" markerWidth="8" markerHeight="8" refX="1" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M8 0 L1 4 L8 8" fill="none" stroke="#53606B" stroke-width="1.4"/></marker></defs>
+<rect x="0" y="0" width="720" height="393" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="720" height="12" fill="#082653" stroke="none" stroke-width="1"/>
+<rect x="0" y="12" width="720" height="6" fill="#00B9C9" stroke="none" stroke-width="1"/>
+<text x="30" y="49" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="700" fill="#082653" text-anchor="start">Iteration through control transfer</text>
+<text x="30" y="72" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#53606B" text-anchor="start">Predicted architectural values for three loop iterations</text>
+<rect x="0" y="381" width="504" height="12" fill="#082653" stroke="none" stroke-width="1"/>
+<rect x="504" y="381" width="144" height="12" fill="#0750E5" stroke="none" stroke-width="1"/>
+<rect x="648" y="381" width="72" height="12" fill="#00B9C9" stroke="none" stroke-width="1"/>
+<rect x="30" y="105" width="300" height="42" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="180.0" y="130.0" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#082653" text-anchor="middle">movq $3, %rcx</text>
+<polyline points="180,147 180,172" stroke="#53606B" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+<rect x="30" y="172" width="300" height="42" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="180.0" y="197.0" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#082653" text-anchor="middle">repeat: subq $1, %rcx</text>
+<polyline points="180,214 180,237" stroke="#53606B" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+<rect x="30" y="237" width="300" height="42" fill="#F0F5FA" stroke="#A8B3BF" stroke-width="1"/>
+<text x="180.0" y="262.0" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#082653" text-anchor="middle">jne repeat</text>
+<polyline points="30,258 15,258 15,193 30,193" stroke="#53606B" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+<text x="42" y="296" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="400" fill="#53606B" text-anchor="start">ZF = 0: repeat</text>
+<polyline points="180,279 180,321" stroke="#53606B" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+<text x="192" y="309" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="400" fill="#53606B" text-anchor="start">ZF = 1</text>
+<rect x="30" y="321" width="300" height="37" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="180.0" y="343.5" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#082653" text-anchor="middle">nop</text>
+<rect x="365" y="105" width="325" height="253" fill="#F0F5FA" stroke="#A8B3BF" stroke-width="1"/>
+<rect x="365" y="105" width="325" height="29" fill="#082653" stroke="none" stroke-width="1"/>
+<text x="377" y="124" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="start">Predicted state after SUB</text>
+<rect x="380" y="148" width="295" height="51" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="527.5" y="168.0" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="700" fill="#082653" text-anchor="middle">RCX = 2   ZF = 0</text>
+<text x="527.5" y="187.0" font-family="DejaVu Sans Mono, monospace" font-size="11" font-weight="400" fill="#53606B" text-anchor="middle">Taken</text>
+<rect x="380" y="212" width="295" height="51" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="527.5" y="232.0" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="700" fill="#082653" text-anchor="middle">RCX = 1   ZF = 0</text>
+<text x="527.5" y="251.0" font-family="DejaVu Sans Mono, monospace" font-size="11" font-weight="400" fill="#53606B" text-anchor="middle">Taken</text>
+<rect x="380" y="276" width="295" height="51" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="527.5" y="296.0" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="700" fill="#082653" text-anchor="middle">RCX = 0   ZF = 1</text>
+<text x="527.5" y="315.0" font-family="DejaVu Sans Mono, monospace" font-size="11" font-weight="400" fill="#53606B" text-anchor="middle">Not taken</text>
+</svg>

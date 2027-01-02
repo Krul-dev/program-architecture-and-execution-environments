@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="610" viewBox="0 0 720 305" role="img" aria-labelledby="title desc">
+<title id="title">Architectural abstraction of state</title>
+<desc id="desc">Multiple internal configurations may realize the same architectural state</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L7 4 L0 8" fill="none" stroke="#53606B" stroke-width="1.4"/></marker><marker id="back" markerWidth="8" markerHeight="8" refX="1" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M8 0 L1 4 L8 8" fill="none" stroke="#53606B" stroke-width="1.4"/></marker></defs>
+<rect x="0" y="0" width="720" height="305" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="720" height="12" fill="#082653" stroke="none" stroke-width="1"/>
+<rect x="0" y="12" width="720" height="6" fill="#00B9C9" stroke="none" stroke-width="1"/>
+<text x="30" y="49" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="700" fill="#082653" text-anchor="start">Architectural abstraction of state</text>
+<text x="30" y="72" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#53606B" text-anchor="start">Multiple internal configurations may realize the same architectural state</text>
+<rect x="0" y="293" width="504" height="12" fill="#082653" stroke="none" stroke-width="1"/>
+<rect x="504" y="293" width="144" height="12" fill="#0750E5" stroke="none" stroke-width="1"/>
+<rect x="648" y="293" width="72" height="12" fill="#00B9C9" stroke="none" stroke-width="1"/>
+<rect x="35" y="103" width="265" height="61" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="167.5" y="128.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#082653" text-anchor="middle">Physical state A</text>
+<text x="167.5" y="147.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#53606B" text-anchor="middle">Different internal organization</text>
+<polyline points="300,133.5 350,133.5 350,173 410,173" stroke="#53606B" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+<rect x="35" y="179" width="265" height="61" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="167.5" y="204.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#082653" text-anchor="middle">Physical state B</text>
+<text x="167.5" y="223.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#53606B" text-anchor="middle">Different internal organization</text>
+<polyline points="300,209.5 350,209.5 350,173 410,173" stroke="#53606B" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+<rect x="410" y="126" width="275" height="94" fill="#F0F5FA" stroke="#A8B3BF" stroke-width="1"/>
+<text x="547.5" y="167.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#082653" text-anchor="middle">Architectural state S</text>
+<text x="547.5" y="186.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#53606B" text-anchor="middle">Same architecturally visible values</text>
+<text x="360" y="273" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#53606B" text-anchor="middle">Internal physical differences need not be architecturally observable.</text>
+</svg>

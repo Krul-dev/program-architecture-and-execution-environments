@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="664" viewBox="0 0 720 332" role="img" aria-labelledby="title desc">
+<title id="title">Architectural register and contents</title>
+<desc id="desc">The same bit pattern can acquire different interpretations</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L7 4 L0 8" fill="none" stroke="#53606B" stroke-width="1.4"/></marker><marker id="back" markerWidth="8" markerHeight="8" refX="1" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M8 0 L1 4 L8 8" fill="none" stroke="#53606B" stroke-width="1.4"/></marker></defs>
+<rect x="0" y="0" width="720" height="332" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="720" height="12" fill="#082653" stroke="none" stroke-width="1"/>
+<rect x="0" y="12" width="720" height="6" fill="#00B9C9" stroke="none" stroke-width="1"/>
+<text x="30" y="49" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="700" fill="#082653" text-anchor="start">Architectural register and contents</text>
+<text x="30" y="72" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#53606B" text-anchor="start">The same bit pattern can acquire different interpretations</text>
+<rect x="0" y="320" width="504" height="12" fill="#082653" stroke="none" stroke-width="1"/>
+<rect x="504" y="320" width="144" height="12" fill="#0750E5" stroke="none" stroke-width="1"/>
+<rect x="648" y="320" width="72" height="12" fill="#00B9C9" stroke="none" stroke-width="1"/>
+<rect x="35" y="100" width="650" height="81" fill="#F0F5FA" stroke="#A8B3BF" stroke-width="1"/>
+<text x="360.0" y="135.0" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#082653" text-anchor="middle">Architectural resource: RAX</text>
+<text x="360.0" y="154.0" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="400" fill="#53606B" text-anchor="middle">0x000000000000002A</text>
+<rect x="35" y="234" width="208" height="61" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="139.0" y="259.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#082653" text-anchor="middle">Integer</text>
+<text x="139.0" y="278.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#53606B" text-anchor="middle">42</text>
+<polyline points="360,181 360,207 139,207 139,234" stroke="#53606B" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+<rect x="256" y="234" width="208" height="61" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="360.0" y="259.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#082653" text-anchor="middle">Address</text>
+<text x="360.0" y="278.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#53606B" text-anchor="middle">0x2A (if usable)</text>
+<polyline points="360,181 360,207 360,207 360,234" stroke="#53606B" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+<rect x="477" y="234" width="208" height="61" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="581.0" y="259.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#082653" text-anchor="middle">Bit pattern</text>
+<text x="581.0" y="278.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#53606B" text-anchor="middle">…00101010</text>
+<polyline points="360,181 360,207 581,207 581,234" stroke="#53606B" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+</svg>

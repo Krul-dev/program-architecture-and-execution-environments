@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="620" viewBox="0 0 720 310" role="img" aria-labelledby="title desc">
+<title id="title">Architectural interaction</title>
+<desc id="desc">An interface enables interaction; a specification describes its contract</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L7 4 L0 8" fill="none" stroke="#53606B" stroke-width="1.4"/></marker><marker id="back" markerWidth="8" markerHeight="8" refX="1" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M8 0 L1 4 L8 8" fill="none" stroke="#53606B" stroke-width="1.4"/></marker></defs>
+<rect x="0" y="0" width="720" height="310" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="720" height="12" fill="#082653" stroke="none" stroke-width="1"/>
+<rect x="0" y="12" width="720" height="6" fill="#00B9C9" stroke="none" stroke-width="1"/>
+<text x="30" y="49" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="700" fill="#082653" text-anchor="start">Architectural interaction</text>
+<text x="30" y="72" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#53606B" text-anchor="start">An interface enables interaction; a specification describes its contract</text>
+<rect x="0" y="298" width="504" height="12" fill="#082653" stroke="none" stroke-width="1"/>
+<rect x="504" y="298" width="144" height="12" fill="#0750E5" stroke="none" stroke-width="1"/>
+<rect x="648" y="298" width="72" height="12" fill="#00B9C9" stroke="none" stroke-width="1"/>
+<rect x="30" y="120" width="220" height="105" fill="#F0F5FA" stroke="#A8B3BF" stroke-width="1"/>
+<text x="140.0" y="167.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#082653" text-anchor="middle">Component A</text>
+<text x="140.0" y="186.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#53606B" text-anchor="middle">Internal implementation</text>
+<rect x="470" y="120" width="220" height="105" fill="#F0F5FA" stroke="#A8B3BF" stroke-width="1"/>
+<text x="580.0" y="167.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#082653" text-anchor="middle">Component B</text>
+<text x="580.0" y="186.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#53606B" text-anchor="middle">Internal implementation</text>
+<rect x="285" y="142" width="150" height="60" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="360.0" y="176.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#082653" text-anchor="middle">Interface</text>
+<polyline points="250,172 285,172" stroke="#53606B" stroke-width="1.5" fill="none" marker-end="url(#arrow)" marker-start="url(#back)"/>
+<polyline points="435,172 470,172" stroke="#53606B" stroke-width="1.5" fill="none" marker-end="url(#arrow)" marker-start="url(#back)"/>
+<rect x="203" y="245" width="314" height="37" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="360.0" y="267.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#082653" text-anchor="middle">Specification / architectural contract</text>
+<polyline points="360,245 360,202" stroke="#53606B" stroke-width="1.5" fill="none" stroke-dasharray="4 3" marker-end="url(#arrow)"/>
+</svg>

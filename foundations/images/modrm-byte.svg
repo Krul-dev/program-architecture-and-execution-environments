@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="638" viewBox="0 0 720 319" role="img" aria-labelledby="title desc">
+<title id="title">ModR/M byte</title>
+<desc id="desc">D8 hexadecimal = 11011000 binary; interpreted for opcode 01 with REX.W</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L7 4 L0 8" fill="none" stroke="#53606B" stroke-width="1.4"/></marker><marker id="back" markerWidth="8" markerHeight="8" refX="1" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M8 0 L1 4 L8 8" fill="none" stroke="#53606B" stroke-width="1.4"/></marker></defs>
+<rect x="0" y="0" width="720" height="319" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="720" height="12" fill="#082653" stroke="none" stroke-width="1"/>
+<rect x="0" y="12" width="720" height="6" fill="#00B9C9" stroke="none" stroke-width="1"/>
+<text x="30" y="49" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="700" fill="#082653" text-anchor="start">ModR/M byte</text>
+<text x="30" y="72" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#53606B" text-anchor="start">D8 hexadecimal = 11011000 binary; interpreted for opcode 01 with REX.W</text>
+<rect x="0" y="307" width="504" height="12" fill="#082653" stroke="none" stroke-width="1"/>
+<rect x="504" y="307" width="144" height="12" fill="#0750E5" stroke="none" stroke-width="1"/>
+<rect x="648" y="307" width="72" height="12" fill="#00B9C9" stroke="none" stroke-width="1"/>
+<text x="71.25" y="105" font-family="DejaVu Sans Mono, monospace" font-size="11" font-weight="400" fill="#53606B" text-anchor="middle">7</text>
+<text x="153.75" y="105" font-family="DejaVu Sans Mono, monospace" font-size="11" font-weight="400" fill="#53606B" text-anchor="middle">6</text>
+<text x="236.25" y="105" font-family="DejaVu Sans Mono, monospace" font-size="11" font-weight="400" fill="#53606B" text-anchor="middle">5</text>
+<text x="318.75" y="105" font-family="DejaVu Sans Mono, monospace" font-size="11" font-weight="400" fill="#53606B" text-anchor="middle">4</text>
+<text x="401.25" y="105" font-family="DejaVu Sans Mono, monospace" font-size="11" font-weight="400" fill="#53606B" text-anchor="middle">3</text>
+<text x="483.75" y="105" font-family="DejaVu Sans Mono, monospace" font-size="11" font-weight="400" fill="#53606B" text-anchor="middle">2</text>
+<text x="566.25" y="105" font-family="DejaVu Sans Mono, monospace" font-size="11" font-weight="400" fill="#53606B" text-anchor="middle">1</text>
+<text x="648.75" y="105" font-family="DejaVu Sans Mono, monospace" font-size="11" font-weight="400" fill="#53606B" text-anchor="middle">0</text>
+<rect x="30.0" y="114" width="82.5" height="42" fill="#F0F5FA" stroke="#A8B3BF" stroke-width="1"/>
+<text x="71.25" y="140.0" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="700" fill="#082653" text-anchor="middle">1</text>
+<rect x="112.5" y="114" width="82.5" height="42" fill="#F0F5FA" stroke="#A8B3BF" stroke-width="1"/>
+<text x="153.75" y="140.0" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="700" fill="#082653" text-anchor="middle">1</text>
+<rect x="195.0" y="114" width="82.5" height="42" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="236.25" y="140.0" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="700" fill="#082653" text-anchor="middle">0</text>
+<rect x="277.5" y="114" width="82.5" height="42" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="318.75" y="140.0" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="700" fill="#082653" text-anchor="middle">1</text>
+<rect x="360.0" y="114" width="82.5" height="42" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="401.25" y="140.0" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="700" fill="#082653" text-anchor="middle">1</text>
+<rect x="442.5" y="114" width="82.5" height="42" fill="#F0F5FA" stroke="#A8B3BF" stroke-width="1"/>
+<text x="483.75" y="140.0" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="700" fill="#082653" text-anchor="middle">0</text>
+<rect x="525.0" y="114" width="82.5" height="42" fill="#F0F5FA" stroke="#A8B3BF" stroke-width="1"/>
+<text x="566.25" y="140.0" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="700" fill="#082653" text-anchor="middle">0</text>
+<rect x="607.5" y="114" width="82.5" height="42" fill="#F0F5FA" stroke="#A8B3BF" stroke-width="1"/>
+<text x="648.75" y="140.0" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="700" fill="#082653" text-anchor="middle">0</text>
+<polyline points="112.5,156 112.5,181" stroke="#53606B" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+<rect x="34" y="181" width="157" height="71" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="112.5" y="211.0" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#082653" text-anchor="middle">mod = 11</text>
+<text x="112.5" y="230.0" font-family="DejaVu Sans Mono, monospace" font-size="11" font-weight="400" fill="#53606B" text-anchor="middle">Register-direct</text>
+<polyline points="318.75,156 318.75,181" stroke="#53606B" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+<rect x="199" y="181" width="239.5" height="71" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="318.75" y="211.0" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#082653" text-anchor="middle">reg = 011</text>
+<text x="318.75" y="230.0" font-family="DejaVu Sans Mono, monospace" font-size="11" font-weight="400" fill="#53606B" text-anchor="middle">RBX (source)</text>
+<polyline points="566.25,156 566.25,181" stroke="#53606B" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+<rect x="446.5" y="181" width="239.5" height="71" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="566.25" y="211.0" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#082653" text-anchor="middle">r/m = 000</text>
+<text x="566.25" y="230.0" font-family="DejaVu Sans Mono, monospace" font-size="11" font-weight="400" fill="#53606B" text-anchor="middle">RAX (destination)</text>
+<text x="360" y="288" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#53606B" text-anchor="middle">The meaning of reg and r/m depends on the opcode and extension bits.</text>
+</svg>

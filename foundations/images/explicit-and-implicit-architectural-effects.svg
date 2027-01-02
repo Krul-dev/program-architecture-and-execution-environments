@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="692" viewBox="0 0 720 346" role="img" aria-labelledby="title desc">
+<title id="title">Explicit and implicit architectural effects</title>
+<desc id="desc">Example: addq %rbx, %rax</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L7 4 L0 8" fill="none" stroke="#53606B" stroke-width="1.4"/></marker><marker id="back" markerWidth="8" markerHeight="8" refX="1" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M8 0 L1 4 L8 8" fill="none" stroke="#53606B" stroke-width="1.4"/></marker></defs>
+<rect x="0" y="0" width="720" height="346" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="720" height="12" fill="#082653" stroke="none" stroke-width="1"/>
+<rect x="0" y="12" width="720" height="6" fill="#00B9C9" stroke="none" stroke-width="1"/>
+<text x="30" y="49" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="700" fill="#082653" text-anchor="start">Explicit and implicit architectural effects</text>
+<text x="30" y="72" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#53606B" text-anchor="start">Example: addq %rbx, %rax</text>
+<rect x="0" y="334" width="504" height="12" fill="#082653" stroke="none" stroke-width="1"/>
+<rect x="504" y="334" width="144" height="12" fill="#0750E5" stroke="none" stroke-width="1"/>
+<rect x="648" y="334" width="72" height="12" fill="#00B9C9" stroke="none" stroke-width="1"/>
+<rect x="225" y="98" width="270" height="48" fill="#F0F5FA" stroke="#A8B3BF" stroke-width="1"/>
+<text x="360.0" y="126.0" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#082653" text-anchor="middle">addq %rbx, %rax</text>
+<polyline points="360,146 360,163 187.5,163 187.5,181" stroke="#53606B" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+<rect x="30" y="181" width="315" height="129" fill="#F0F5FA" stroke="#A8B3BF" stroke-width="1"/>
+<rect x="30" y="181" width="315" height="29" fill="#082653" stroke="none" stroke-width="1"/>
+<text x="42" y="200" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="start">Explicit access</text>
+<rect x="43" y="219" width="289" height="35" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="187.5" y="240.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#082653" text-anchor="middle">RBX — Read</text>
+<rect x="43" y="263" width="289" height="35" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="187.5" y="284.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#082653" text-anchor="middle">RAX — Read and write</text>
+<polyline points="360,146 360,163 532.5,163 532.5,181" stroke="#53606B" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+<rect x="375" y="181" width="315" height="129" fill="#F0F5FA" stroke="#A8B3BF" stroke-width="1"/>
+<rect x="375" y="181" width="315" height="29" fill="#082653" stroke="none" stroke-width="1"/>
+<text x="387" y="200" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="start">Implicit effects</text>
+<rect x="388" y="219" width="289" height="35" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="532.5" y="240.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#082653" text-anchor="middle">RFLAGS — Arithmetic flags updated</text>
+<rect x="388" y="263" width="289" height="35" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="532.5" y="284.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#082653" text-anchor="middle">RIP — Sequential continuation</text>
+</svg>

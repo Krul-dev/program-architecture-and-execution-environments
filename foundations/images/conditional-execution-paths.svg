@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="810" viewBox="0 0 720 405" role="img" aria-labelledby="title desc">
+<title id="title">Conditional execution paths</title>
+<desc id="desc">The comparison and conditional jump select one of two instruction paths</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L7 4 L0 8" fill="none" stroke="#53606B" stroke-width="1.4"/></marker><marker id="back" markerWidth="8" markerHeight="8" refX="1" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M8 0 L1 4 L8 8" fill="none" stroke="#53606B" stroke-width="1.4"/></marker></defs>
+<rect x="0" y="0" width="720" height="405" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="720" height="12" fill="#082653" stroke="none" stroke-width="1"/>
+<rect x="0" y="12" width="720" height="6" fill="#00B9C9" stroke="none" stroke-width="1"/>
+<text x="30" y="49" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="700" fill="#082653" text-anchor="start">Conditional execution paths</text>
+<text x="30" y="72" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#53606B" text-anchor="start">The comparison and conditional jump select one of two instruction paths</text>
+<rect x="0" y="393" width="504" height="12" fill="#082653" stroke="none" stroke-width="1"/>
+<rect x="504" y="393" width="144" height="12" fill="#0750E5" stroke="none" stroke-width="1"/>
+<rect x="648" y="393" width="72" height="12" fill="#00B9C9" stroke="none" stroke-width="1"/>
+<rect x="225" y="98" width="270" height="45" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="360.0" y="124.5" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#082653" text-anchor="middle">cmpq $10, %rax</text>
+<polyline points="360,143 360,163" stroke="#53606B" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+<rect x="225" y="163" width="270" height="42" fill="#F0F5FA" stroke="#A8B3BF" stroke-width="1"/>
+<text x="360.0" y="188.0" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#082653" text-anchor="middle">je equal</text>
+<polyline points="360,205 360,218 187.5,218 187.5,241" stroke="#53606B" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+<rect x="30" y="241" width="315" height="92" fill="#F0F5FA" stroke="#A8B3BF" stroke-width="1"/>
+<rect x="30" y="241" width="315" height="29" fill="#082653" stroke="none" stroke-width="1"/>
+<text x="42" y="260" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="start">ZF = 0 (not equal)</text>
+<rect x="43" y="278" width="289" height="22" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="187.5" y="293.0" font-family="DejaVu Sans Mono, monospace" font-size="11" font-weight="700" fill="#082653" text-anchor="middle">movq $0, %rbx</text>
+<rect x="43" y="302" width="289" height="22" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="187.5" y="317.0" font-family="DejaVu Sans Mono, monospace" font-size="11" font-weight="700" fill="#082653" text-anchor="middle">jmp continuation</text>
+<polyline points="187.5,333 187.5,345 360,345 360,361" stroke="#53606B" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+<polyline points="360,205 360,218 532.5,218 532.5,241" stroke="#53606B" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+<rect x="375" y="241" width="315" height="92" fill="#F0F5FA" stroke="#A8B3BF" stroke-width="1"/>
+<rect x="375" y="241" width="315" height="29" fill="#082653" stroke="none" stroke-width="1"/>
+<text x="387" y="260" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="start">ZF = 1 (equal)</text>
+<rect x="388" y="278" width="289" height="22" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="532.5" y="293.0" font-family="DejaVu Sans Mono, monospace" font-size="11" font-weight="700" fill="#082653" text-anchor="middle">equal: movq $1, %rbx</text>
+<polyline points="532.5,333 532.5,345 360,345 360,361" stroke="#53606B" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+<rect x="225" y="361" width="270" height="29" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="360.0" y="379.5" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="700" fill="#082653" text-anchor="middle">continuation: nop</text>
+</svg>

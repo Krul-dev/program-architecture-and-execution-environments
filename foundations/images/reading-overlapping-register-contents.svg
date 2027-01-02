@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="690" viewBox="0 0 720 345" role="img" aria-labelledby="title desc">
+<title id="title">Reading overlapping register contents</title>
+<desc id="desc">One bit pattern, multiple architectural designations</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L7 4 L0 8" fill="none" stroke="#53606B" stroke-width="1.4"/></marker><marker id="back" markerWidth="8" markerHeight="8" refX="1" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M8 0 L1 4 L8 8" fill="none" stroke="#53606B" stroke-width="1.4"/></marker></defs>
+<rect x="0" y="0" width="720" height="345" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="720" height="12" fill="#082653" stroke="none" stroke-width="1"/>
+<rect x="0" y="12" width="720" height="6" fill="#00B9C9" stroke="none" stroke-width="1"/>
+<text x="30" y="49" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="700" fill="#082653" text-anchor="start">Reading overlapping register contents</text>
+<text x="30" y="72" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#53606B" text-anchor="start">One bit pattern, multiple architectural designations</text>
+<rect x="0" y="333" width="504" height="12" fill="#082653" stroke="none" stroke-width="1"/>
+<rect x="504" y="333" width="144" height="12" fill="#0750E5" stroke="none" stroke-width="1"/>
+<rect x="648" y="333" width="72" height="12" fill="#00B9C9" stroke="none" stroke-width="1"/>
+<text x="360" y="104" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="400" fill="#53606B" text-anchor="middle">RAX = 0x123456789ABCDEF0</text>
+<rect x="48" y="115" width="78" height="42" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="87.0" y="141.0" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#082653" text-anchor="middle">12</text>
+<rect x="126" y="115" width="78" height="42" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="165.0" y="141.0" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#082653" text-anchor="middle">34</text>
+<rect x="204" y="115" width="78" height="42" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="243.0" y="141.0" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#082653" text-anchor="middle">56</text>
+<rect x="282" y="115" width="78" height="42" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="321.0" y="141.0" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#082653" text-anchor="middle">78</text>
+<rect x="360" y="115" width="78" height="42" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="399.0" y="141.0" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#082653" text-anchor="middle">9A</text>
+<rect x="438" y="115" width="78" height="42" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="477.0" y="141.0" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#082653" text-anchor="middle">BC</text>
+<rect x="516" y="115" width="78" height="42" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="555.0" y="141.0" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#082653" text-anchor="middle">DE</text>
+<rect x="594" y="115" width="78" height="42" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="633.0" y="141.0" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#082653" text-anchor="middle">F0</text>
+<text x="48" y="197" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#082653" text-anchor="start">EAX</text>
+<text x="104" y="197" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="400" fill="#082653" text-anchor="start">0x9ABCDEF0</text>
+<rect x="360" y="178" width="312" height="25" fill="#F0F5FA" stroke="#A8B3BF" stroke-width="1"/>
+<text x="48" y="229" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#082653" text-anchor="start">AX</text>
+<text x="104" y="229" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="400" fill="#082653" text-anchor="start">0xDEF0</text>
+<rect x="516" y="210" width="156" height="25" fill="#F0F5FA" stroke="#A8B3BF" stroke-width="1"/>
+<text x="48" y="261" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#082653" text-anchor="start">AH</text>
+<text x="104" y="261" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="400" fill="#082653" text-anchor="start">0xDE</text>
+<rect x="516" y="242" width="78" height="25" fill="#F0F5FA" stroke="#A8B3BF" stroke-width="1"/>
+<text x="48" y="293" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#082653" text-anchor="start">AL</text>
+<text x="104" y="293" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="400" fill="#082653" text-anchor="start">0xF0</text>
+<rect x="594" y="274" width="78" height="25" fill="#F0F5FA" stroke="#A8B3BF" stroke-width="1"/>
+<text x="360" y="327" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#53606B" text-anchor="middle">Shaded ranges align with the bytes selected by each designation.</text>
+</svg>

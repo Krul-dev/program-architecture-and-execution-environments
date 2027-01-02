@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="600" viewBox="0 0 720 300" role="img" aria-labelledby="title desc">
+<title id="title">Instruction encoding lengths</title>
+<desc id="desc">Illustrative consecutive instruction boundaries in sixteen bytes</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L7 4 L0 8" fill="none" stroke="#53606B" stroke-width="1.4"/></marker><marker id="back" markerWidth="8" markerHeight="8" refX="1" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M8 0 L1 4 L8 8" fill="none" stroke="#53606B" stroke-width="1.4"/></marker></defs>
+<rect x="0" y="0" width="720" height="300" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="720" height="12" fill="#082653" stroke="none" stroke-width="1"/>
+<rect x="0" y="12" width="720" height="6" fill="#00B9C9" stroke="none" stroke-width="1"/>
+<text x="30" y="49" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="700" fill="#082653" text-anchor="start">Instruction encoding lengths</text>
+<text x="30" y="72" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#53606B" text-anchor="start">Illustrative consecutive instruction boundaries in sixteen bytes</text>
+<rect x="0" y="288" width="504" height="12" fill="#082653" stroke="none" stroke-width="1"/>
+<rect x="504" y="288" width="144" height="12" fill="#0750E5" stroke="none" stroke-width="1"/>
+<rect x="648" y="288" width="72" height="12" fill="#00B9C9" stroke="none" stroke-width="1"/>
+<text x="40" y="106" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#082653" text-anchor="start">x86-64: variable-length encodings</text>
+<rect x="40" y="118" width="80" height="47" fill="#F0F5FA" stroke="#A8B3BF" stroke-width="1"/>
+<text x="80" y="138" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="700" fill="#082653" text-anchor="middle">I1</text>
+<text x="80" y="154" font-family="DejaVu Sans Mono, monospace" font-size="11" font-weight="400" fill="#53606B" text-anchor="middle">2 B</text>
+<rect x="120" y="118" width="160" height="47" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="200" y="138" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="700" fill="#082653" text-anchor="middle">I2</text>
+<text x="200" y="154" font-family="DejaVu Sans Mono, monospace" font-size="11" font-weight="400" fill="#53606B" text-anchor="middle">4 B</text>
+<rect x="280" y="118" width="120" height="47" fill="#F0F5FA" stroke="#A8B3BF" stroke-width="1"/>
+<text x="340" y="138" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="700" fill="#082653" text-anchor="middle">I3</text>
+<text x="340" y="154" font-family="DejaVu Sans Mono, monospace" font-size="11" font-weight="400" fill="#53606B" text-anchor="middle">3 B</text>
+<rect x="400" y="118" width="280" height="47" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="540" y="138" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="700" fill="#082653" text-anchor="middle">I4</text>
+<text x="540" y="154" font-family="DejaVu Sans Mono, monospace" font-size="11" font-weight="400" fill="#53606B" text-anchor="middle">7 B</text>
+<text x="40" y="195" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#082653" text-anchor="start">A64: fixed 4-byte encodings</text>
+<rect x="40" y="207" width="160" height="47" fill="#F0F5FA" stroke="#A8B3BF" stroke-width="1"/>
+<text x="120" y="227" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="700" fill="#082653" text-anchor="middle">I1</text>
+<text x="120" y="243" font-family="DejaVu Sans Mono, monospace" font-size="11" font-weight="400" fill="#53606B" text-anchor="middle">4 B</text>
+<rect x="200" y="207" width="160" height="47" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="280" y="227" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="700" fill="#082653" text-anchor="middle">I2</text>
+<text x="280" y="243" font-family="DejaVu Sans Mono, monospace" font-size="11" font-weight="400" fill="#53606B" text-anchor="middle">4 B</text>
+<rect x="360" y="207" width="160" height="47" fill="#F0F5FA" stroke="#A8B3BF" stroke-width="1"/>
+<text x="440" y="227" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="700" fill="#082653" text-anchor="middle">I3</text>
+<text x="440" y="243" font-family="DejaVu Sans Mono, monospace" font-size="11" font-weight="400" fill="#53606B" text-anchor="middle">4 B</text>
+<rect x="520" y="207" width="160" height="47" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="600" y="227" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="700" fill="#082653" text-anchor="middle">I4</text>
+<text x="600" y="243" font-family="DejaVu Sans Mono, monospace" font-size="11" font-weight="400" fill="#53606B" text-anchor="middle">4 B</text>
+</svg>

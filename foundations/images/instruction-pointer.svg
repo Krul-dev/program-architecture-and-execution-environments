@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="602" viewBox="0 0 720 301" role="img" aria-labelledby="title desc">
+<title id="title">Instruction pointer</title>
+<desc id="desc">RIP designates the continuation address, not the instruction bytes</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L7 4 L0 8" fill="none" stroke="#53606B" stroke-width="1.4"/></marker><marker id="back" markerWidth="8" markerHeight="8" refX="1" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M8 0 L1 4 L8 8" fill="none" stroke="#53606B" stroke-width="1.4"/></marker></defs>
+<rect x="0" y="0" width="720" height="301" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="720" height="12" fill="#082653" stroke="none" stroke-width="1"/>
+<rect x="0" y="12" width="720" height="6" fill="#00B9C9" stroke="none" stroke-width="1"/>
+<text x="30" y="49" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="700" fill="#082653" text-anchor="start">Instruction pointer</text>
+<text x="30" y="72" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#53606B" text-anchor="start">RIP designates the continuation address, not the instruction bytes</text>
+<rect x="0" y="289" width="504" height="12" fill="#082653" stroke="none" stroke-width="1"/>
+<rect x="504" y="289" width="144" height="12" fill="#0750E5" stroke="none" stroke-width="1"/>
+<rect x="648" y="289" width="72" height="12" fill="#00B9C9" stroke="none" stroke-width="1"/>
+<rect x="30" y="113" width="185" height="64" fill="#F0F5FA" stroke="#A8B3BF" stroke-width="1"/>
+<text x="122.5" y="139.5" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#082653" text-anchor="middle">RIP</text>
+<text x="122.5" y="158.5" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="400" fill="#53606B" text-anchor="middle">p</text>
+<polyline points="215,145 270,145" stroke="#53606B" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+<rect x="270" y="115" width="420" height="35" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="480.0" y="136.5" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="700" fill="#082653" text-anchor="middle">p  |  Instruction A</text>
+<rect x="270" y="159" width="420" height="35" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="480.0" y="180.5" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="700" fill="#082653" text-anchor="middle">p + n  |  Instruction B</text>
+<rect x="270" y="203" width="420" height="35" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="480.0" y="224.5" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="700" fill="#082653" text-anchor="middle">…  |  Subsequent bytes</text>
+<text x="360" y="271" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#53606B" text-anchor="middle">After ordinary sequential execution of A (length n), RIP = p + n.</text>
+</svg>

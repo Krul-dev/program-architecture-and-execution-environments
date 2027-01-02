@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="666" viewBox="0 0 720 333" role="img" aria-labelledby="title desc">
+<title id="title">Hardware threads within processor cores</title>
+<desc id="desc">A core may support one or several Hardware Execution Contexts</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L7 4 L0 8" fill="none" stroke="#53606B" stroke-width="1.4"/></marker><marker id="back" markerWidth="8" markerHeight="8" refX="1" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M8 0 L1 4 L8 8" fill="none" stroke="#53606B" stroke-width="1.4"/></marker></defs>
+<rect x="0" y="0" width="720" height="333" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="720" height="12" fill="#082653" stroke="none" stroke-width="1"/>
+<rect x="0" y="12" width="720" height="6" fill="#00B9C9" stroke="none" stroke-width="1"/>
+<text x="30" y="49" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="700" fill="#082653" text-anchor="start">Hardware threads within processor cores</text>
+<text x="30" y="72" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#53606B" text-anchor="start">A core may support one or several Hardware Execution Contexts</text>
+<rect x="0" y="321" width="504" height="12" fill="#082653" stroke="none" stroke-width="1"/>
+<rect x="504" y="321" width="144" height="12" fill="#0750E5" stroke="none" stroke-width="1"/>
+<rect x="648" y="321" width="72" height="12" fill="#00B9C9" stroke="none" stroke-width="1"/>
+<rect x="30" y="101" width="315" height="194" fill="#F0F5FA" stroke="#A8B3BF" stroke-width="1"/>
+<rect x="30" y="101" width="315" height="29" fill="#082653" stroke="none" stroke-width="1"/>
+<text x="42" y="120" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="start">Single-threaded core</text>
+<rect x="47" y="145" width="281" height="66" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="187.5" y="172.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#082653" text-anchor="middle">Hardware thread 0</text>
+<text x="187.5" y="191.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#53606B" text-anchor="middle">Architectural state</text>
+<polyline points="187.5,211 187.5,241" stroke="#53606B" stroke-width="1.5" fill="none"/>
+<rect x="43" y="241" width="289" height="39" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="187.5" y="264.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#082653" text-anchor="middle">Core execution resources</text>
+<rect x="375" y="101" width="315" height="194" fill="#F0F5FA" stroke="#A8B3BF" stroke-width="1"/>
+<rect x="375" y="101" width="315" height="29" fill="#082653" stroke="none" stroke-width="1"/>
+<text x="387" y="120" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="start">SMT core (two threads)</text>
+<rect x="388" y="145" width="143" height="66" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="459.5" y="172.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#082653" text-anchor="middle">Hardware thread 0</text>
+<text x="459.5" y="191.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#53606B" text-anchor="middle">Architectural state</text>
+<rect x="534" y="145" width="143" height="66" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="605.5" y="172.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#082653" text-anchor="middle">Hardware thread 1</text>
+<text x="605.5" y="191.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#53606B" text-anchor="middle">Architectural state</text>
+<polyline points="459.5,211 459.5,241" stroke="#53606B" stroke-width="1.5" fill="none"/>
+<polyline points="605.5,211 605.5,241" stroke="#53606B" stroke-width="1.5" fill="none"/>
+<rect x="388" y="241" width="289" height="39" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="532.5" y="264.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#082653" text-anchor="middle">Core execution resources</text>
+</svg>

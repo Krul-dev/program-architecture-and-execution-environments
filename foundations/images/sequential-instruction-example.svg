@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="692" viewBox="0 0 720 346" role="img" aria-labelledby="title desc">
+<title id="title">Sequential instruction example</title>
+<desc id="desc">Predicted instruction offsets for a variable-length encoding sequence</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L7 4 L0 8" fill="none" stroke="#53606B" stroke-width="1.4"/></marker><marker id="back" markerWidth="8" markerHeight="8" refX="1" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M8 0 L1 4 L8 8" fill="none" stroke="#53606B" stroke-width="1.4"/></marker></defs>
+<rect x="0" y="0" width="720" height="346" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="720" height="12" fill="#082653" stroke="none" stroke-width="1"/>
+<rect x="0" y="12" width="720" height="6" fill="#00B9C9" stroke="none" stroke-width="1"/>
+<text x="30" y="49" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="700" fill="#082653" text-anchor="start">Sequential instruction example</text>
+<text x="30" y="72" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#53606B" text-anchor="start">Predicted instruction offsets for a variable-length encoding sequence</text>
+<rect x="0" y="334" width="504" height="12" fill="#082653" stroke="none" stroke-width="1"/>
+<rect x="504" y="334" width="144" height="12" fill="#0750E5" stroke="none" stroke-width="1"/>
+<rect x="648" y="334" width="72" height="12" fill="#00B9C9" stroke="none" stroke-width="1"/>
+<text x="30" y="106" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#082653" text-anchor="start">Instruction</text>
+<text x="480" y="106" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#082653" text-anchor="middle">Offset from p</text>
+<text x="650" y="106" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#082653" text-anchor="middle">Length</text>
+<rect x="30" y="118" width="660" height="28" fill="#F0F5FA" stroke="#A8B3BF" stroke-width="1"/>
+<text x="43" y="137" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="400" fill="#082653" text-anchor="start">movabsq …, %rax</text>
+<text x="480" y="137" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="700" fill="#082653" text-anchor="middle">+0</text>
+<text x="650" y="137" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="400" fill="#53606B" text-anchor="middle">10 B</text>
+<rect x="30" y="151" width="660" height="28" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="43" y="170" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="400" fill="#082653" text-anchor="start">movb …, %al</text>
+<text x="480" y="170" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="700" fill="#082653" text-anchor="middle">+10</text>
+<text x="650" y="170" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="400" fill="#53606B" text-anchor="middle">2 B</text>
+<rect x="30" y="184" width="660" height="28" fill="#F0F5FA" stroke="#A8B3BF" stroke-width="1"/>
+<text x="43" y="203" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="400" fill="#082653" text-anchor="start">movb …, %ah</text>
+<text x="480" y="203" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="700" fill="#082653" text-anchor="middle">+12</text>
+<text x="650" y="203" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="400" fill="#53606B" text-anchor="middle">2 B</text>
+<rect x="30" y="217" width="660" height="28" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="43" y="236" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="400" fill="#082653" text-anchor="start">movw …, %ax</text>
+<text x="480" y="236" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="700" fill="#082653" text-anchor="middle">+14</text>
+<text x="650" y="236" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="400" fill="#53606B" text-anchor="middle">4 B</text>
+<rect x="30" y="250" width="660" height="28" fill="#F0F5FA" stroke="#A8B3BF" stroke-width="1"/>
+<text x="43" y="269" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="400" fill="#082653" text-anchor="start">movl …, %eax</text>
+<text x="480" y="269" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="700" fill="#082653" text-anchor="middle">+18</text>
+<text x="650" y="269" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="400" fill="#53606B" text-anchor="middle">5 B</text>
+<rect x="30" y="283" width="660" height="28" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="43" y="302" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="400" fill="#082653" text-anchor="start">Next instruction</text>
+<text x="480" y="302" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="700" fill="#082653" text-anchor="middle">+23</text>
+<text x="650" y="302" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="400" fill="#53606B" text-anchor="middle">—</text>
+</svg>

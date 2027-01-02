@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="660" viewBox="0 0 720 330" role="img" aria-labelledby="title desc">
+<title id="title">Independence of implementations</title>
+<desc id="desc">Different implementations can rely on a common architectural contract</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L7 4 L0 8" fill="none" stroke="#53606B" stroke-width="1.4"/></marker><marker id="back" markerWidth="8" markerHeight="8" refX="1" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M8 0 L1 4 L8 8" fill="none" stroke="#53606B" stroke-width="1.4"/></marker></defs>
+<rect x="0" y="0" width="720" height="330" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="720" height="12" fill="#082653" stroke="none" stroke-width="1"/>
+<rect x="0" y="12" width="720" height="6" fill="#00B9C9" stroke="none" stroke-width="1"/>
+<text x="30" y="49" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="700" fill="#082653" text-anchor="start">Independence of implementations</text>
+<text x="30" y="72" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#53606B" text-anchor="start">Different implementations can rely on a common architectural contract</text>
+<rect x="0" y="318" width="504" height="12" fill="#082653" stroke="none" stroke-width="1"/>
+<rect x="504" y="318" width="144" height="12" fill="#0750E5" stroke="none" stroke-width="1"/>
+<rect x="648" y="318" width="72" height="12" fill="#00B9C9" stroke="none" stroke-width="1"/>
+<rect x="30" y="115" width="210" height="65" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="135.0" y="151.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#082653" text-anchor="middle">Software implementation A</text>
+<rect x="30" y="220" width="210" height="65" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="135.0" y="256.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#082653" text-anchor="middle">Software implementation B</text>
+<rect x="275" y="155" width="170" height="90" fill="#F0F5FA" stroke="#A8B3BF" stroke-width="1"/>
+<text x="360.0" y="194.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#082653" text-anchor="middle">Common ISA</text>
+<text x="360.0" y="213.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#53606B" text-anchor="middle">Specified behavior</text>
+<rect x="480" y="115" width="210" height="65" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="585.0" y="151.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#082653" text-anchor="middle">Processor implementation A</text>
+<rect x="480" y="220" width="210" height="65" fill="#FFFFFF" stroke="#A8B3BF" stroke-width="1"/>
+<text x="585.0" y="256.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#082653" text-anchor="middle">Processor implementation B</text>
+<polyline points="240,147.5 257,147.5 257,180 275,180" stroke="#53606B" stroke-width="1.5" fill="none" marker-end="url(#arrow)" marker-start="url(#back)"/>
+<polyline points="445,180 463,180 463,147.5 480,147.5" stroke="#53606B" stroke-width="1.5" fill="none" marker-end="url(#arrow)" marker-start="url(#back)"/>
+<polyline points="240,252.5 257,252.5 257,220 275,220" stroke="#53606B" stroke-width="1.5" fill="none" marker-end="url(#arrow)" marker-start="url(#back)"/>
+<polyline points="445,220 463,220 463,252.5 480,252.5" stroke="#53606B" stroke-width="1.5" fill="none" marker-end="url(#arrow)" marker-start="url(#back)"/>
+</svg>
