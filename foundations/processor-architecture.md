@@ -48,7 +48,7 @@ The distinction between ISA and microarchitecture is an instance of the more gen
 
 The ISA specifies architectural behavior. The microarchitecture establishes mechanisms through which that behavior is realized.
 
-![Architectural abstraction of a processor](../images/architectural-abstraction-of-a-processor.svg)
+![Architectural abstraction of a processor](images/architectural-abstraction-of-a-processor.svg)
 
 Understanding architectural behavior does not ordinarily require understanding every detail of its microarchitectural realization.
 
@@ -66,7 +66,7 @@ A processor core is a hardware processing unit capable of executing machine inst
 
 A processor package may contain multiple cores, together with other hardware resources and interconnection mechanisms.
 
-![Processor hardware organization](../images/processor-hardware-organization.svg)
+![Processor hardware organization](images/processor-hardware-organization.svg)
 
 The term *processor* is commonly used to refer to the complete processor component. More specific terminology is appropriate when distinctions between packages, dies and cores become relevant.
 
@@ -135,7 +135,7 @@ The following characteristics were identified through the processor specificatio
 | Virtual address width | 48 bits |
 | Byte order | Little-endian |
 
-The original experimental evidence and its interpretation are retained in [Reference Processor Evidence](../results/lscpu.md).
+The original experimental evidence and its interpretation are retained in [Reference Processor Evidence](../experiments/processor-architecture/results/lscpu.md).
 
 ### 4.2. Observed processor topology
 
@@ -160,7 +160,7 @@ The correspondence between physical core identifiers and logical CPU identifiers
 | 6 | 10 | E-core |
 | 7 | 11 | E-core |
 
-![Observed processor topology](../images/observed-processor-topology.svg)
+![Observed processor topology](../experiments/processor-architecture/images/observed-processor-topology.svg)
 
 The diagram represents the logical organization reported by Linux, together with the interpretation of the processor core types. It does not represent the physical placement of the cores on the semiconductor die.
 
@@ -179,7 +179,7 @@ In particular, distinctions must be made between:
 
 The reference processor supports 39-bit physical addresses and 48-bit virtual addresses.
 
-![Architectural widths](../images/architectural-widths.svg)
+![Architectural widths](images/architectural-widths.svg)
 
 These widths determine architectural addressing capacities rather than the amount of physical memory installed in the computer.
 
@@ -238,7 +238,7 @@ An architectural register identity does not necessarily correspond to a fixed ph
 
 Modern microarchitectures may employ register renaming mechanisms through which architectural register identities are associated with physical storage resources during execution.
 
-![Architectural and physical registers](../images/architectural-and-physical-registers.svg)
+![Architectural and physical registers](images/architectural-and-physical-registers.svg)
 
 The architectural register is the resource specified by the ISA. Physical register storage belongs to its technological realization.
 
@@ -252,7 +252,7 @@ Consequently, an architectural register name implicitly refers to a register bel
 
 For example, logical CPUs 0 and 1 of the reference processor belong to the same physical core but maintain distinct architectural register states.
 
-![Registers and hardware execution contexts](../images/registers-and-hardware-execution-contexts.svg)
+![Registers and hardware execution contexts](images/registers-and-hardware-execution-contexts.svg)
 
 An instruction modifying RAX on logical CPU 0 does not thereby modify RAX on logical CPU 1.
 
@@ -276,7 +276,7 @@ In 64-bit mode, the conventional x86-64 architecture provides sixteen 64-bit gen
 | RSP | Stack pointer |
 | R8–R15 | Additional general-purpose registers |
 
-![x86-64 general-purpose registers](../images/x86-64-general-purpose-registers.svg)
+![x86-64 general-purpose registers](images/x86-64-general-purpose-registers.svg)
 
 The first eight registers have historical origins in earlier generations of the x86 architecture. The additional eight registers were introduced with the 64-bit extension.
 
@@ -296,7 +296,7 @@ Register usage may be governed by architectural requirements, software interoper
 | Application Binary Interface | The System V AMD64 ABI uses RDI for the first ordinary integer or pointer argument of a function. |
 | Program implementation | A programmer may select RBX to retain an intermediate computational result, subject to applicable constraints. |
 
-![Responsibilities governing register usage](../images/register-usage-responsibilities.svg)
+![Responsibilities governing register usage](images/register-usage-responsibilities.svg)
 
 Architectural requirements establish the behavior of machine instructions.
 
@@ -349,11 +349,11 @@ The following sequence was executed in the reference environment:
 | `movw $0x3344, %ax` | `123456789ABC3344` |
 | `movl $0x55667788, %eax` | `0000000055667788` |
 
-![Observed register writes](../images/observed-register-writes.svg)
+![Observed register writes](../experiments/processor-architecture/images/observed-register-writes.svg)
 
 The last operation is therefore not simply a replacement of the lower 32 bits. Its zero-extension behavior is specified by the ISA. The observations are consistent with these architectural rules; they are not a proof for every possible instruction or implementation.
 
-The procedure and original observations are retained in [E1 — Register Writes](../results/e1-register-writes.md).
+The procedure and original observations are retained in [E1 — Register Writes](../experiments/processor-architecture/results/e1-register-writes.md).
 
 ### 5.8. Instruction pointer
 
@@ -445,7 +445,7 @@ Unlike architectures with fixed-width instruction encodings, x86-64 supports var
 
 The first seven instructions were observed to advance RIP by their respective lengths. The final instruction terminated the process through a Linux system call, so no subsequent user-space instruction pointer was observed.
 
-![Observed sequential instruction execution](../images/observed-sequential-instruction-execution.svg)
+![Observed sequential instruction execution](../experiments/processor-architecture/images/observed-sequential-instruction-execution.svg)
 
 These particular encodings are observed assembler choices, not a claim that every equivalent assembly instruction has a unique encoding. Nonsequential execution through an explicit jump remains to be investigated experimentally in E2.
 
@@ -465,7 +465,7 @@ Endianness concerns the representation of multibyte values, not reversal of an e
 
 An instruction may access resources that are not explicitly named in its assembly operands. For example, `addq %rbx, %rax` explicitly reads RBX and reads and writes RAX; it also modifies arithmetic status flags and ordinarily advances RIP. A description restricted to the explicit operands is not a complete description of architectural state transformation.
 
-The experimental evidence for sequential execution is retained in [E2 — Sequential Instruction Execution](../results/e2-sequential-instruction-execution.md).
+The experimental evidence for sequential execution is retained in [E2 — Sequential Instruction Execution](../experiments/processor-architecture/results/e2-sequential-instruction-execution.md).
 
 ## 7. Native Programs and Their Execution Environments
 
@@ -511,7 +511,7 @@ For the observed executable, each of the three loadable segments corresponds to 
 
 Here `r`, `w` and `x` designate read, write and execute permissions; `p` designates a private mapping, not necessarily exclusive physical backing.
 
-![ELF loadable segments and mappings](../images/elf-loadable-segments-and-mappings.svg)
+![ELF loadable segments and mappings](../experiments/processor-architecture/images/elf-loadable-segments-and-mappings.svg)
 
 If a file-backed region begins at file offset $o$ and virtual address $a$, corresponding bytes within that region have offsets $o+k$ and addresses $a+k$. In our executable, `xxd` and GDB established equality of all 39 machine-code bytes and the following 64 zero-valued bytes at file offset `0x1000` and virtual address `0x401000` respectively.
 
@@ -525,7 +525,7 @@ In x86-64, ordinary stack pushes decrease RSP. Stack growth toward lower numeric
 
 A separate run reported a soft stack resource limit of 8 MiB. A resource limit is not the size of an existing mapping, the amount of stack currently used, or the amount of resident physical memory. Linux may expand a stack mapping in response to a suitable memory access, subject to resource limits and other mapping constraints. Merely decreasing RSP does not itself establish a new mapping.
 
-The evidence and detailed linker and mapping observations are retained in [Supplementary — ELF Loading](../results/supplementary-elf-loading.md).
+The evidence and detailed linker and mapping observations are retained in [Supplementary — ELF Loading](../experiments/processor-architecture/results/supplementary-elf-loading.md).
 
 ## 8. System Interaction, Exceptions and Termination
 
@@ -576,13 +576,13 @@ The signal information structure contains common fields and a union of signal-sp
 
 The original instruction sequence terminated normally through the requested exit system call. The debugger-modified execution stopped upon SIGSEGV; resuming it with `continue` delivered the signal under the observed debugger configuration and resulted in abnormal termination.
 
-![Normal and abnormal process termination](../images/normal-and-abnormal-process-termination.svg)
+![Normal and abnormal process termination](../experiments/processor-architecture/images/normal-and-abnormal-process-termination.svg)
 
 The same executable therefore supported two observed execution paths, distinguished by their execution states and resulting operations. Linux manages process termination in both cases. The processor itself does not implement the Linux notion of a process lifecycle.
 
 A conventional hosted C program may return from `main` because runtime startup machinery calls it and arranges termination after its return. Our standalone assembly entry point `_start` is not an ordinary function called by that machinery.
 
-The original observations are retained in [Supplementary — Exceptions and Signals](../results/supplementary-exceptions-and-signals.md).
+The original observations are retained in [Supplementary — Exceptions and Signals](../experiments/processor-architecture/results/supplementary-exceptions-and-signals.md).
 
 ## 9. Architectural Responsibilities and Experimental Scope
 
@@ -607,12 +607,12 @@ Experimental investigation of explicit nonsequential control transfer (E2) and s
 - Intel, [Intel 64 and IA-32 Architectures Software Developer's Manuals](https://www.intel.com/content/www/us/en/developer/articles/technical/intel-sdm.html).
 - AMD, AMD64 Architecture Programmer's Manual.
 - Linux, `lscpu(1)` manual page.
-- [Reference Processor Evidence](../results/lscpu.md).
+- [Reference Processor Evidence](../experiments/processor-architecture/results/lscpu.md).
 
-- [E1 — Register Writes](../results/e1-register-writes.md).
-- [E2 — Sequential Instruction Execution](../results/e2-sequential-instruction-execution.md).
-- [Supplementary — ELF Loading](../results/supplementary-elf-loading.md).
-- [Supplementary — Exceptions and Signals](../results/supplementary-exceptions-and-signals.md).
+- [E1 — Register Writes](../experiments/processor-architecture/results/e1-register-writes.md).
+- [E2 — Sequential Instruction Execution](../experiments/processor-architecture/results/e2-sequential-instruction-execution.md).
+- [Supplementary — ELF Loading](../experiments/processor-architecture/results/supplementary-elf-loading.md).
+- [Supplementary — Exceptions and Signals](../experiments/processor-architecture/results/supplementary-exceptions-and-signals.md).
 - [ELF Generic ABI — Program Header](https://gabi.xinuos.com/elf/07-pheader.html).
 - Linux manual pages: `elf(5)`, `proc_pid_maps(5)`, `getrlimit(2)`, `syscall(2)`, `sigaction(2)`, `vdso(7)`.
 - [GNU GDB documentation](https://sourceware.org/gdb/current/onlinedocs/gdb.html).

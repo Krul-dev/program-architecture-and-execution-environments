@@ -11,4 +11,4 @@ The following SVG resources were supplied by Raul Gomez as visual references for
 | correspondence-consumer-behavior.svg | sample_stathub_brand_5(1).svg |
 | stathub-diagram-design-system.svg | stathub-diagram-design-system.svg |
 
-These examples supplement the [working conventions](../../ai-context/personal-repository/diagram-conventions.md). They are original work of Raul Gomez, licensed under [CC BY 4.0](../../LICENSES/CC-BY-4.0.md) as declared in the [licensing policy](../../LICENSE.md).
+These examples supplement the [working conventions](../diagram-conventions.md). They are original work of Raul Gomez, licensed under [CC BY 4.0](../../../LICENSES/CC-BY-4.0.md) as declared in the [licensing policy](../../../LICENSE.md).

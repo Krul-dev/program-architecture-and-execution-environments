@@ -1,17 +1,17 @@
 # Investigation records
 
-This directory holds the individual investigations, each corresponding to a roadmap milestone. Add a milestone directory only when its investigation begins or a clearly identified need arises.
+This directory holds the experimental records grouped by subject. Add a subject directory only when its investigation begins or a clearly identified need arises.
 
 ## Self-containment
 
-Each investigation retains and organizes the intellectual resources necessary for its understanding, reproduction and continuation within its own directory, while drawing upon shared repository-level resources when appropriate. It is a working unit within this repository, not an independent Git repository.
+Each subject directory keeps the resources needed to reproduce and continue its experiments together and links to the [conceptual text](../foundations/), while drawing upon shared repository-level resources when appropriate. It is a working unit within this repository, not an independent Git repository.
 
 An investigation may contain the following components. Apart from the `README.md`, introduce them only when they serve an identifiable purpose; do not create empty directories.
 
 | Component | Purpose |
 |---|---|
 | `README.md` | Introduction, objectives, navigation and reproduction guidance. |
-| `docs/` | Conceptual developments, experimental designs, explanations and interpretations. |
+| `docs/` | Experimental designs, explanations and interpretations. |
 | `images/` | Investigation-specific diagrams and illustrations. |
 | `src/` | Original source code developed for the investigation. |
 | `tests/` | Software tests and supporting validation resources. |
@@ -23,7 +23,7 @@ The [licensing policy](../LICENSE.md) establishes the default license of each co
 
 ## Investigation records
 
-Each milestone starts with a README.md identifying its purpose, prerequisites, conceptual questions and current state. Use Markdown for explanatory notes and experimental reports.
+Each subject directory starts with a README.md identifying its purpose, prerequisites, conceptual questions and current state. Use Markdown for explanatory notes and experimental reports.
 
 When an investigation includes several experiments, identify each with a descriptive name, such as `01-register-observation`, used consistently across the applicable components. Each experimental report should identify the exact source and include the commands, predictions recorded before execution, environment details, observations and interpretation.
 
@@ -43,4 +43,4 @@ This convention does not preclude CSV, JSON or other structured or binary format
 
 Do not claim observations that have not occurred. Separate documented facts, observations, explanatory models and proposals. Record versions and implementation details needed for reproducibility.
 
-Begin with [Milestone 0.1 — Processor architecture](area-00-hardware-foundations/0.1-processor-architecture/README.md).
+Begin with [Milestone 0.1 — Processor architecture](processor-architecture/README.md).

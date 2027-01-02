@@ -217,11 +217,11 @@ Use established computer science terminology whenever possible. When proposing a
 
 ## 6. Documentation and diagrams
 
-Use Markdown as the default format for investigation notes and experimental reports. Follow the [approved diagram conventions](diagram-conventions.md), which supersede the original Section 6.
+Use Markdown as the default format for investigation notes and experimental reports. Follow the [approved diagram conventions](../stathub-diagram-branding/diagram-conventions.md), which supersede the original Section 6.
 
-Each milestone should ordinarily maintain a consolidated conceptual reference document, incrementally developed as the investigation progresses. Its organization should be determined by the conceptual relationships and intended use of the accumulated knowledge, rather than necessarily reproducing the chronological organization of the investigative activities. Experimental evidence and graphical resources should remain separately organized and be referenced from the conceptual document when appropriate.
+The educational text in `foundations/` should ordinarily maintain a consolidated conceptual reference for each subject, incrementally developed as the investigation progresses. Its organization should be determined by the conceptual relationships and intended use of the accumulated knowledge, rather than necessarily reproducing the chronological organization of the investigative activities. Experimental evidence and graphical resources should remain separately organized and be referenced from the conceptual document when appropriate.
 
-This is a default organizational convention, not a prohibition against maintaining multiple reference documents when the scope or complexity of a milestone justifies them.
+This is a default organizational convention, not a prohibition against maintaining multiple reference documents when the scope or complexity of a subject justifies them.
 
 ## 7. Relationship with other investigations
 
@@ -229,6 +229,6 @@ This educational investigation is independent of the StatHub Quarto Templates im
 
 ## 8. Current starting point
 
-The roadmap review has been accepted and the user authorized preparation of a new repository for this investigation. Begin with Area 0, Milestone 0.1, then progress to native compiled C programs on Linux before Lua, CPython and Java. See the [roadmap](../../docs/roadmap.md) and [current status](../../docs/status.md). No detailed educational investigation or experiment has been completed yet.
+The roadmap review has been accepted and the user authorized preparation of a new repository for this investigation. Begin with Area 0, Milestone 0.1, then progress to native compiled C programs on Linux before Lua, CPython and Java. See the [roadmap](../planning/roadmap.md) and [current status](../planning/status.md). Consult the current status record for progress since this starting point.
 
 Sections 1–5 preserve the supplied starting prompt. Sections 6–8 reflect the amended diagram requirements and subsequent authorization to begin this separate investigation.

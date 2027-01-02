@@ -16,7 +16,7 @@ Additional conceptual questions concerning the current assembly program remain t
 
 ## Conceptual reference
 
-[Processor Architecture](docs/processor-architecture.md) consolidates the knowledge accumulated throughout the milestone. It is developed incrementally and can be read independently of the investigative activities.
+[Processor Architecture](../../foundations/processor-architecture.md) consolidates the knowledge accumulated throughout the milestone. It is developed incrementally and can be read independently of the investigative activities.
 
 ## Questions for discussion
 
@@ -36,7 +36,7 @@ Additional conceptual questions concerning the current assembly program remain t
 | [ELF loading](results/supplementary-elf-loading.md) | Supplementary | Correspondence between the executable file and the process memory mappings. |
 | [Exceptions and signals](results/supplementary-exceptions-and-signals.md) | Supplementary | Normal termination compared with termination by `SIGSEGV`. |
 
-The experiments use the program [register-writes.s](src/register-writes.s). E1 describes how to build and inspect it.
+The experiments use the program [register-writes.s](src/register-writes.s). Run reproduction commands from `experiments/processor-architecture/`. [E1](results/e1-register-writes.md) describes how to build and inspect the program. The ignored `build/` directory holds disposable outputs.
 
 ## Proposed investigation workflow
 

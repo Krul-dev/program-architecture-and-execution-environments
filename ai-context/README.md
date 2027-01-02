@@ -1,6 +1,6 @@
 # AI context provisioning
 
-The Personal AI-Context Package Index identifies the core package to consume as Personal-Global Context. The investigation-specific context is tracked separately in `personal-repository/`.
+The Personal AI-Context Package Index identifies the core package to consume as Personal-Global Context. The investigation-specific context is tracked in [personal-repository](personal-repository/). Consult the [roadmap](planning/roadmap.md) and [status](planning/status.md) before choosing activities. These planning files are ordinary repository context with no separate package or release. The [provisional diagram package](stathub-diagram-branding/) supplies the adopted visual conventions.
 
 ## Selected source
 

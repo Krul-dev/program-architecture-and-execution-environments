@@ -51,7 +51,7 @@ The listing reproduces the experimental instructions and termination sequence di
 
 ### 2.2. Reproduction
 
-From the milestone directory:
+From `experiments/processor-architecture/`:
 
 ```bash
 mkdir -p build

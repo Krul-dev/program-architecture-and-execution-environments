@@ -64,4 +64,4 @@ Every standalone diagram should incorporate:
 
 When requested, provide the SVG source for retention as an independent intellectual resource. Use descriptive kebab-case filenames, such as `process-memory-organization.svg`, `lua-function-representation.svg`, and `computation-system-interaction.svg`.
 
-The [supplied reference diagrams](../../references/diagram-examples/) complement these written requirements; they do not establish additional universal color semantics.
+The [supplied reference diagrams](examples/) complement these written requirements; they do not establish additional universal color semantics.

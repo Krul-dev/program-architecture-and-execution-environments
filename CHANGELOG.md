@@ -24,3 +24,21 @@ This document records significant changes to the Program Architecture and Execut
 - Experiments on register writes and sequential instruction execution, with their assembly source code.
 - Supplementary investigations of ELF loading, process memory mappings, exceptions, signals and process termination.
 - Extension of the processor architecture reference to instruction encoding, execution environments and process termination, with supporting diagrams.
+
+### Changed
+
+- **Breaking change:** Reorganized the repository by intellectual
+  resource purpose, replacing the milestone-based `investigations/`
+  hierarchy with separate `foundations/` and `experiments/` areas.
+  Update existing document links and experimental working directories
+  to use the new locations.
+- Relocated the educational roadmap, investigation status and
+  associated diagrams from the root `docs/` and `images/` directories
+  to `ai-context/planning/`.
+- Consolidated the adopted StatHub diagram conventions and six
+  reference examples under `ai-context/stathub-diagram-branding/`
+  as a provisional, incomplete package without official StatHub
+  authority.
+- Updated repository navigation, AI context initialization,
+  experimental reproduction guidance and licensing references to
+  follow the new organization.

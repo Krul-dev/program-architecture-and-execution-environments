@@ -24,15 +24,15 @@ These defaults apply to original contents, both at the repository level and with
 | Component | Default license |
 |---|---|
 | `README.md`, `AGENTS.md`, `CHANGELOG.md` | CC BY 4.0 |
-| `docs/` | CC BY 4.0 |
-| `images/` | CC BY 4.0 |
-| Original repository-specific AI context | CC BY 4.0 |
+| `foundations/` text and experimental documentation | CC BY 4.0 |
+| Original diagrams in all `images/` directories | CC BY 4.0 |
+| Original repository-specific AI context, including planning documents and provisional diagram guidance | CC BY 4.0 |
 | `src/` | MIT |
 | `tests/` | MIT |
 | `Makefile` and executable build scripts | MIT |
 | `results/` | According to the nature and provenance of the retained material |
-| `references/diagram-examples/` | CC BY 4.0, by explicit declaration |
-| Other `references/` contents | Applicable original licensing terms |
+| `ai-context/stathub-diagram-branding/examples/` | CC BY 4.0, by explicit declaration |
+| External materials in `references/` | Applicable original licensing terms |
 
 The nature and intended use of a resource, rather than its directory or file extension alone, determine its licensing classification. Executable software and automation resources remain under MIT even when located in documentation directories, and original documentation describing reference materials remains under CC BY 4.0.
 
@@ -40,7 +40,7 @@ Explicit licensing declarations for particular resources supersede these default
 
 ## Explicit declarations
 
-The six StatHub diagram examples under `references/diagram-examples/` are original work of Raul Gomez, developed outside this repository, and are licensed under CC BY 4.0. They remain among the references because their principal purpose is to serve as reference resources.
+The six StatHub diagram examples under `ai-context/stathub-diagram-branding/examples/` are original work of Raul Gomez, developed outside this repository, and are licensed under CC BY 4.0. They serve as reference resources in the provisional diagram package.
 
 ## External resources and provisioned context
 

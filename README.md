@@ -11,22 +11,20 @@ Resources are classified primarily according to their purpose, and secondarily a
 | Path | Purpose |
 |---|---|
 | [AGENTS.md](AGENTS.md) | Entry point for AI collaborators and context initialization. |
-| `docs/` | Textual documentation concerning the investigation as a whole. |
-| [docs/roadmap.md](docs/roadmap.md) | Accepted progression of areas and milestones. |
-| [docs/status.md](docs/status.md) | Current investigation status and next activity. |
-| `images/` | Graphical intellectual resources of repository-wide relevance, organized into subdirectories according to their conceptual scope or purpose. |
-| [images/roadmap/](images/roadmap/README.md) | Reusable roadmap diagrams. |
+| [foundations/](foundations/processor-architecture.md) | Educational text organized by subject, with general diagrams in `foundations/images/`. |
+| [experiments/](experiments/README.md) | Reproducible experiments by subject, including source, evidence and observation-specific diagrams. The text links to these diagrams where needed. |
+| [ai-context/planning/](ai-context/planning/roadmap.md) | Roadmap, current status and planning diagrams. |
+| [ai-context/stathub-diagram-branding/](ai-context/stathub-diagram-branding/) | Provisional diagram guidance and reference examples. |
 | [ai-context/personal-repository/](ai-context/personal-repository/README.md) | Investigation-specific instructions and established conceptual distinctions. |
 | `ai-context/personal-global/` | Locally provisioned Core Personal AI-Context Package; not tracked in Git. |
-| [investigations/](investigations/README.md) | Individual investigations: self-contained units holding their own documentation, images, source code and evidence. |
-| [references/](references/README.md) | Intellectual resources obtained from other sources or activities, with their provenance. |
+| [references/](references/README.md) | Guidance on retaining external resources and documenting provenance. |
 | [LICENSE.md](LICENSE.md) | Component-specific licensing policy. |
 
 ## Getting started
 
-1. Read the [roadmap](docs/roadmap.md) and [current status](docs/status.md).
-2. Review the [investigation brief](ai-context/personal-repository/investigation-brief.md) and [diagram conventions](ai-context/personal-repository/diagram-conventions.md).
-3. Begin with [Milestone 0.1 — Processor architecture](investigations/area-00-hardware-foundations/0.1-processor-architecture/README.md). The discussion and experiments are intentionally not yet performed.
+1. Read the [roadmap](ai-context/planning/roadmap.md) and [current status](ai-context/planning/status.md).
+2. Review the [investigation brief](ai-context/personal-repository/investigation-brief.md) and [diagram conventions](ai-context/stathub-diagram-branding/diagram-conventions.md).
+3. Read [Processor architecture](foundations/processor-architecture.md) alongside [Milestone 0.1 — Processor architecture](experiments/processor-architecture/README.md).
 4. For AI collaborators, initialize the selected context as specified in AGENTS.md.
 
 The starter archive includes a locally provisioned copy of the core personal package. If working from Git instead, [provision it manually](ai-context/README.md). No package manager or build system is required.
